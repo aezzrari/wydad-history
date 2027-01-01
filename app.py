@@ -905,7 +905,7 @@ def players():
     df['Competition'] = df['Competition'].fillna("Inconnu")
 
     # Clean numeric columns to ensure JS gets proper numbers
-    for col in ["Buts", "CartonJaune", "CartonRouge", "Minutes", "TAB_Marque", "TAB_Rate"]:
+    for col in ["Buts", "CartonJaune", "CartonRouge", "Minutes", "TAB_Marque", "TAB_Rate", "Penalty_Marque", "Penalty_Rate"]:
         if col in df.columns:
             df[col] = pd.to_numeric(df[col], errors='coerce').fillna(0)
 
@@ -1020,6 +1020,8 @@ def add_match():
         buts = request.form.getlist("player_buts[]")
         jaunes = request.form.getlist("player_jaunes[]")
         rouges = request.form.getlist("player_rouges[]")
+        penalty_marques = request.form.getlist("player_penalty_marque[]")
+        penalty_rates = request.form.getlist("player_penalty_rate[]")
         tab_marques = request.form.getlist("player_tab_marque[]")
         tab_rates = request.form.getlist("player_tab_rate[]")
 
@@ -1038,8 +1040,10 @@ def add_match():
                     "Buts": buts[i] or "0",
                     "CartonJaune": jaunes[i] or "0",
                     "CartonRouge": rouges[i] or "0",
-                    "TAB_Marque": tab_marques[i] if i < len(tab_marques) else 0,
-                    "TAB_Rate": tab_rates[i] if i < len(tab_rates) else 0
+                    "TAB_Marque": tab_marques[i] if score_tab and i < len(tab_marques) else 0,
+                    "TAB_Rate": tab_rates[i] if score_tab and i < len(tab_rates) else 0,
+                    "Penalty_Marque": penalty_marques[i] if i < len(penalty_marques) else 0,
+                    "Penalty_Rate": penalty_rates[i] if i < len(penalty_rates) else 0
                 })
 
         if formation_records:
@@ -1068,6 +1072,8 @@ def import_csv():
             
             # Read temp and append to main
             df_new = pd.read_csv(temp_path, sep=";", encoding="utf-8")
+            target_columns = pd.read_csv(target_file, sep=";", encoding="utf-8", nrows=0).columns
+            df_new = df_new.reindex(columns=target_columns, fill_value=0)
             df_new.to_csv(target_file, mode='a', header=False, index=False, sep=";", encoding="utf-8")
             
             os.remove(temp_path)

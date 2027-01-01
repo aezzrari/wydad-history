@@ -77,7 +77,7 @@
 
     .player-row {
         display: grid;
-        grid-template-columns: 1.8fr 1fr 0.6fr 0.5fr 0.5fr 0.5fr 0.6fr 0.6fr 40px;
+        grid-template-columns: 1.8fr 1fr 0.6fr 0.5fr 0.5fr 0.5fr 0.6fr 0.6fr 0.6fr 0.6fr 40px;
         gap: 6px;
         background: #ffffff;
         padding: 8px 12px;
@@ -325,7 +325,7 @@
                     <input type="text" name="score" placeholder="ex: 2-1" required>
                 </div>
                 <div class="form-group">
-                    <label>Score TAB (Optionnel)</label>
+                    <label>Score séance TAB (optionnel)</label>
                     <input type="text" name="score_tab" id="score_tab" placeholder="ex: 5-4">
                 </div>
             </div>
@@ -340,7 +340,7 @@
                     <div>Buts</div>
                     <div>CJ</div>
                     <div>CR</div>
-                    <div>TAB✅</div>
+                    <div title="Pénalty marqué pendant le match, inclus dans Buts">Pén.✅</div><div title="Pénalty raté pendant le match">Pén.❌</div><div title="Tir au but marqué en séance">TAB✅</div>
                     <div>TAB❌</div>
                     <div></div>
                 </div>
@@ -515,7 +515,7 @@
                 <div>Buts</div>
                 <div>CJ</div>
                 <div>CR</div>
-                <div>TAB✅</div>
+                <div title="Pénalty marqué pendant le match, inclus dans Buts">Pén.✅</div><div title="Pénalty raté pendant le match">Pén.❌</div><div title="Tir au but marqué en séance">TAB✅</div>
                 <div>TAB❌</div>
                 <div></div>
             </div>
@@ -586,6 +586,8 @@
                     <input type="number" name="player_buts[]" value="${p.Buts}">
                     <input type="number" step="1" name="player_jaunes[]" value="${p.CartonJaune}">
                     <input type="number" step="1" name="player_rouges[]" value="${p.CartonRouge}">
+                    <input type="number" min="0" name="player_penalty_marque[]" aria-label="Pénalty marqué pendant le match" value="${p.Penalty_Marque || 0}">
+                    <input type="number" min="0" name="player_penalty_rate[]" aria-label="Pénalty raté pendant le match" value="${p.Penalty_Rate || 0}">
                     <input type="number" name="player_tab_marque[]" class="tab-input" value="${p.TAB_Marque || 0}">
                     <input type="number" name="player_tab_rate[]" class="tab-input" value="${p.TAB_Rate || 0}">
                     <button type="button" class="btn-remove" onclick="this.parentElement.remove()">×</button>
@@ -617,7 +619,9 @@
             <input type="number" name="player_buts[]" placeholder="0" value="0">
             <input type="number" step="1" name="player_jaunes[]" placeholder="0" value="0">
             <input type="number" step="1" name="player_rouges[]" placeholder="0" value="0">
-            <input type="number" name="player_tab_marque[]" class="tab-input" placeholder="0" value="0" ${hasTab ? '' : 'disabled'}>
+            <input type="number" min="0" name="player_penalty_marque[]" aria-label="Pénalty marqué pendant le match" value="0">
+                    <input type="number" min="0" name="player_penalty_rate[]" aria-label="Pénalty raté pendant le match" value="0">
+                    <input type="number" name="player_tab_marque[]" class="tab-input" placeholder="0" value="0" ${hasTab ? '' : 'disabled'}>
             <input type="number" name="player_tab_rate[]" class="tab-input" placeholder="0" value="0" ${hasTab ? '' : 'disabled'}>
             <button type="button" class="btn-remove" onclick="this.parentElement.remove()">×</button>
         `;

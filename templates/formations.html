@@ -180,8 +180,10 @@
                             {% for i in range(joueur['CartonJaune']|int) %}<span class="stat-icon">🟨</span>{% endfor %}
                         {% endif %}
                         {% for i in range(joueur['CartonRouge']|int) %}<span class="stat-icon">🟥</span>{% endfor %}
-                        {% for i in range(joueur['TAB_Marque']|int) %}<span class="stat-icon" title="Pénalty marqué">✅</span>{% endfor %}
-                        {% for i in range(joueur['TAB_Rate']|int) %}<span class="stat-icon" title="Pénalty raté">❌</span>{% endfor %}
+                        {% for i in range(joueur.get('Penalty_Marque', 0)|int) %}<span class="stat-icon" title="Pénalty marqué pendant le match (inclus dans les buts)">P✅</span>{% endfor %}
+                        {% for i in range(joueur.get('Penalty_Rate', 0)|int) %}<span class="stat-icon" title="Pénalty raté pendant le match">P❌</span>{% endfor %}
+                        {% for i in range(joueur['TAB_Marque']|int) %}<span class="stat-icon" title="TAB marqué en séance">✅</span>{% endfor %}
+                        {% for i in range(joueur['TAB_Rate']|int) %}<span class="stat-icon" title="TAB raté en séance">❌</span>{% endfor %}
                     </td>
                 </tr>
                 {% endfor %}
@@ -214,8 +216,10 @@
                             {% for i in range(joueur['CartonJaune']|int) %}<span class="stat-icon">🟨</span>{% endfor %}
                         {% endif %}
                         {% for i in range(joueur['CartonRouge']|int) %}<span class="stat-icon">🟥</span>{% endfor %}
-                        {% for i in range(joueur['TAB_Marque']|int) %}<span class="stat-icon" title="Pénalty marqué">✅</span>{% endfor %}
-                        {% for i in range(joueur['TAB_Rate']|int) %}<span class="stat-icon" title="Pénalty raté">❌</span>{% endfor %}
+                        {% for i in range(joueur.get('Penalty_Marque', 0)|int) %}<span class="stat-icon" title="Pénalty marqué pendant le match (inclus dans les buts)">P✅</span>{% endfor %}
+                        {% for i in range(joueur.get('Penalty_Rate', 0)|int) %}<span class="stat-icon" title="Pénalty raté pendant le match">P❌</span>{% endfor %}
+                        {% for i in range(joueur['TAB_Marque']|int) %}<span class="stat-icon" title="TAB marqué en séance">✅</span>{% endfor %}
+                        {% for i in range(joueur['TAB_Rate']|int) %}<span class="stat-icon" title="TAB raté en séance">❌</span>{% endfor %}
                     </td>
                 </tr>
                 {% endfor %}

@@ -267,7 +267,7 @@
                         <th>CJ</th>
                         <th>CR</th>
                         <th>Min.</th>
-                        <th>TAB</th>
+                        <th title="Pénalties pendant le match ; les réussis sont inclus dans les buts">Pénalties</th><th title="Tirs au but après le match">TAB en séance</th>
                     </tr>
                 </thead>
                 <tbody id="seasonal-body"></tbody>
@@ -329,7 +329,7 @@
                         <th style="color: #ca8a04;">CJ</th>
                         <th style="color: var(--wac-red);">CR</th>
                         <th>Min.</th>
-                        <th>TAB</th>
+                        <th title="Pénalties pendant le match ; les réussis sont inclus dans les buts">Pénalties</th><th title="Tirs au but après le match">TAB en séance</th>
                     </tr>
                 </thead>
                 <tbody id="details-body"></tbody>
@@ -430,6 +430,10 @@
         // Initial dropdown population
         updateDropdowns();
 
+        function formatPenalties(scored, missed) {
+            return scored || missed ? `<span title="Pénalties marqués / ratés pendant le match">✅${scored} ❌${missed}</span>` : "";
+        }
+
         function updateStats() {
             const fPlayer = filterPlayer.value.toLowerCase();
             const fSaison = filterSaison.value;
@@ -453,7 +457,7 @@
                 if (matchPlayer && matchSaison && matchComp && matchEquipe && matchLieu) {
                     // Global stats
                     if (!playerStats[pName]) {
-                        playerStats[pName] = { matches: 0, titulaire: 0, goals: 0, yellow: 0, red: 0, minutes: 0, tab_marque: 0, tab_rate: 0 };
+                        playerStats[pName] = { matches: 0, titulaire: 0, goals: 0, yellow: 0, red: 0, minutes: 0, tab_marque: 0, tab_rate: 0, penalty_marque: 0, penalty_rate: 0 };
                     }
                     playerStats[pName].matches += 1;
                     if (row.Titulaire && row.Titulaire.toString().startsWith("Tit")) {
@@ -465,12 +469,14 @@
                     playerStats[pName].minutes += parseInt(row.Minutes) || 0;
                     playerStats[pName].tab_marque += parseInt(row.TAB_Marque) || 0;
                     playerStats[pName].tab_rate += parseInt(row.TAB_Rate) || 0;
+                    playerStats[pName].penalty_marque += parseInt(row.Penalty_Marque) || 0;
+                    playerStats[pName].penalty_rate += parseInt(row.Penalty_Rate) || 0;
 
                     // Seasonal stats (only if ONE specific player is searched)
                     if (fPlayer !== "" && pName.toLowerCase().includes(fPlayer)) {
                         const sName = row.Saison || "Inconnue";
                         if (!seasonalBreakdown[sName]) {
-                            seasonalBreakdown[sName] = { matches: 0, goals: 0, yellow: 0, red: 0, minutes: 0, tab_marque: 0, tab_rate: 0 };
+                            seasonalBreakdown[sName] = { matches: 0, goals: 0, yellow: 0, red: 0, minutes: 0, tab_marque: 0, tab_rate: 0, penalty_marque: 0, penalty_rate: 0 };
                         }
                         seasonalBreakdown[sName].matches += 1;
                         seasonalBreakdown[sName].goals += parseInt(row.Buts) || 0;
@@ -479,6 +485,8 @@
                         seasonalBreakdown[sName].minutes += parseInt(row.Minutes) || 0;
                         seasonalBreakdown[sName].tab_marque += parseInt(row.TAB_Marque) || 0;
                         seasonalBreakdown[sName].tab_rate += parseInt(row.TAB_Rate) || 0;
+                        seasonalBreakdown[sName].penalty_marque += parseInt(row.Penalty_Marque) || 0;
+                        seasonalBreakdown[sName].penalty_rate += parseInt(row.Penalty_Rate) || 0;
                     }
                 }
             });
@@ -492,14 +500,14 @@
                 seasonalCard.style.display = 'block';
                 seasonalBtn.style.display = 'inline-flex';
                 
-                let tM = 0, tG = 0, tY = 0, tR = 0, tMin = 0, tTM = 0, tTR = 0;
+                let tM = 0, tG = 0, tY = 0, tR = 0, tMin = 0, tTM = 0, tTR = 0, tPM = 0, tPR = 0;
                 
                 seasonalBody.innerHTML = Object.keys(seasonalBreakdown)
                     .sort((a, b) => b.localeCompare(a))
                     .map(s => {
                         const d = seasonalBreakdown[s];
                         tM += d.matches; tG += d.goals; tY += d.yellow; tR += d.red; tMin += d.minutes;
-                        tTM += d.tab_marque; tTR += d.tab_rate;
+                        tTM += d.tab_marque; tTR += d.tab_rate; tPM += d.penalty_marque; tPR += d.penalty_rate;
                         
                         let tabStr = "";
                         if (d.tab_marque > 0 || d.tab_rate > 0) {
@@ -514,7 +522,7 @@
                             <td>${d.yellow}</td>
                             <td>${d.red}</td>
                             <td style="color: var(--text-muted); font-size: 0.8rem;">${d.minutes}'</td>
-                            <td>${tabStr}</td>
+                            <td>${formatPenalties(d.penalty_marque, d.penalty_rate)}</td><td>${tabStr}</td>
                         </tr>
                         `;
                     }).join('');
@@ -532,7 +540,7 @@
                         <td>${tY}</td>
                         <td>${tR}</td>
                         <td>${tMin}'</td>
-                        <td>${totalTabStr}</td>
+                        <td>${formatPenalties(tPM, tPR)}</td><td>${totalTabStr}</td>
                     </tr>
                 `;
             } else {
@@ -568,10 +576,10 @@
                     <td style="background: rgba(255, 215, 0, 0.1); font-weight: bold;">${d.yellow > 0 ? d.yellow : ''}</td>
                     <td style="background: rgba(255, 77, 77, 0.1); font-weight: bold;">${d.red > 0 ? d.red : ''}</td>
                     <td>${d.minutes}</td>
-                    <td>${tabStr}</td>
+                    <td>${formatPenalties(d.penalty_marque, d.penalty_rate)}</td><td>${tabStr}</td>
                 </tr>
                 `;
-            }).join('') || '<tr><td colspan="8">Aucune donnée</td></tr>';
+            }).join('') || '<tr><td colspan="9">Aucune donnée</td></tr>';
         }
 
         function renderTable(id, data, cols) {
