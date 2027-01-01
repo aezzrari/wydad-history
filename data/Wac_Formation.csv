@@ -296,7 +296,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2012/13;2013-04-01;22;FUS;Domicile;S. Fettah;Tit.;90;;;;0;0;0;0
 2012/13;2013-04-01;22;FUS;Domicile;Y. El Mankari;Tit.;90;;1.0;;0;0;0;0
 2012/13;2013-04-01;22;FUS;Domicile;M. Berrabah;Tit.;90;;1.0;;0;0;0;0
-2012/13;2013-04-01;22;FUS;Domicile;P. Andersson;Tit.;90;1.0;1.0;;0;0;0;0
+2012/13;2013-04-01;22;FUS;Domicile;P. Andersson;Tit.;90;1.0;1.0;;0;0;1;0
 2012/13;2013-04-01;22;FUS;Domicile;B. El Hilali;Tit.;77;;;;0;0;0;0
 2012/13;2013-04-01;22;FUS;Domicile;O. Najdi;Tit.;63;;;;0;0;0;0
 2012/13;2013-04-01;22;FUS;Domicile;Y. El Houassi;Tit.;89;;;;0;0;0;0
@@ -505,7 +505,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2013/14;2013-11-02;7;MAT;Domicile;N. Oulji;Tit.;90;;;;0;0;0;0
 2013/14;2013-11-02;7;MAT;Domicile;M. Lamssen;Tit.;90;;;;0;0;0;0
 2013/14;2013-11-02;7;MAT;Domicile;W. El Karti;Tit.;87;;;;0;0;0;0
-2013/14;2013-11-02;7;MAT;Domicile;A. Asbahi;Tit.;90;;;;0;0;0;0
+2013/14;2013-11-02;7;MAT;Domicile;A. Asbahi;Tit.;90;;;;0;0;0;1
 2013/14;2013-11-02;7;MAT;Domicile;S. Fettah;Tit.;90;;;;0;0;0;0
 2013/14;2013-11-02;7;MAT;Domicile;Y. El Houassi;Tit.;83;1.0;;;0;0;0;0
 2013/14;2013-11-02;7;MAT;Domicile;M. Ivona;Tit.;78;1.0;;;0;0;0;0
@@ -776,7 +776,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2013/14;2014-04-27;27;FAR;Extérieur;A. Atouchi;Tit.;90;;1.0;;0;0;0;0
 2013/14;2014-04-27;27;FAR;Extérieur;M. Lamssen;Tit.;90;;1.0;;0;0;0;0
 2013/14;2014-04-27;27;FAR;Extérieur;A. Asbahi;Tit.;90;;1.0;;0;0;0;0
-2013/14;2014-04-27;27;FAR;Extérieur;M. Berrabah;Tit.;90;;;;0;0;0;0
+2013/14;2014-04-27;27;FAR;Extérieur;M. Berrabah;Tit.;90;;;;0;0;0;1
 2013/14;2014-04-27;27;FAR;Extérieur;B. Koné;Tit.;78;;;;0;0;0;0
 2013/14;2014-04-27;27;FAR;Extérieur;F. Ondama;Tit.;90;;;;0;0;0;0
 2013/14;2014-04-27;27;FAR;Extérieur;W. El Karti;Tit.;57;;;;0;0;0;0
@@ -807,7 +807,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2013/14;2014-05-18;29;ASS;Extérieur;S. Fettah;Tit.;90;;;;0;0;0;0
 2013/14;2014-05-18;29;ASS;Extérieur;N. Oulji;Tit.;90;;;;0;0;0;0
 2013/14;2014-05-18;29;ASS;Extérieur;Y. El Houassi;Tit.;90;;;;0;0;0;0
-2013/14;2014-05-18;29;ASS;Extérieur;M. Ivona;Tit.;90;1.0;;;0;0;0;0
+2013/14;2014-05-18;29;ASS;Extérieur;M. Ivona;Tit.;90;1.0;;;0;0;1;0
 2013/14;2014-05-18;29;ASS;Extérieur;W. El Karti;Remp.;22;;;;0;0;0;0
 2013/14;2014-05-18;29;ASS;Extérieur;O. Attayat Lah;Remp.;11;;;;0;0;0;0
 2013/14;2014-05-26;30;DHJ;Domicile;M. Akid;Tit.;90;;;;0;0;0;0
@@ -1097,7 +1097,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2014/15;2015-02-20;20;KACM;Domicile;F. Ondama;Tit.;62;;;;0;0;0;0
 2014/15;2015-02-20;20;KACM;Domicile;W. El Karti;Tit.;79;;;;0;0;0;0
 2014/15;2015-02-20;20;KACM;Domicile;B. Koné;Tit.;74;1.0;1.0;;0;0;0;0
-2014/15;2015-02-20;20;KACM;Domicile;M. Ivona;Tit.;90;3.0;;;0;0;0;0
+2014/15;2015-02-20;20;KACM;Domicile;M. Ivona;Tit.;90;3.0;;;0;0;1;0
 2014/15;2015-02-20;20;KACM;Domicile;R. El Hajhouj;Remp.;28;;;;0;0;0;0
 2014/15;2015-02-20;20;KACM;Domicile;R. Hossni;Remp.;11;;;;0;0;0;0
 2014/15;2015-02-20;20;KACM;Domicile;Z. El-Moutaraji;Remp.;16;;;;0;0;0;0
@@ -1304,7 +1304,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2015/16;2015-11-01;5;KAC;Extérieur;A. Kacimi;Tit.;90;;;;0;0;0;0
 2015/16;2015-11-01;5;KAC;Extérieur;S. Saidi;Tit.;90;;;;0;0;0;0
 2015/16;2015-11-01;5;KAC;Extérieur;B. Nekkach;Tit.;25;;;;0;0;0;0
-2015/16;2015-11-01;5;KAC;Extérieur;R. El Hajhouj;Tit.;59;1.0;;;0;0;0;0
+2015/16;2015-11-01;5;KAC;Extérieur;R. El Hajhouj;Tit.;59;1.0;;;0;0;1;0
 2015/16;2015-11-01;5;KAC;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
 2015/16;2015-11-01;5;KAC;Extérieur;I. Haddad;Tit.;15;;;;0;0;0;0
 2015/16;2015-11-01;5;KAC;Extérieur;M. M. Cissé;Tit.;90;;;1.0;0;0;0;0
@@ -1711,7 +1711,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016/17;2016-10-23;6;FAR;Extérieur;A. Bencharki;Tit.;58;1.0;1.0;;0;0;0;0
 2016/17;2016-10-23;6;FAR;Extérieur;W. El Karti;Tit.;78;;;;0;0;0;0
 2016/17;2016-10-23;6;FAR;Extérieur;I. Haddad;Tit.;70;;;;0;0;0;0
-2016/17;2016-10-23;6;FAR;Extérieur;W. Jibor;Tit.;90;1.0;;;0;0;0;0
+2016/17;2016-10-23;6;FAR;Extérieur;W. Jibor;Tit.;90;1.0;;;0;0;1;0
 2016/17;2016-10-23;6;FAR;Extérieur;F. Ondama;Remp.;32;1.0;;;0;0;0;0
 2016/17;2016-10-23;6;FAR;Extérieur;M. Ounajem;Remp.;20;;;;0;0;0;0
 2016/17;2016-10-23;6;FAR;Extérieur;J. Ait Ben Idder;Remp.;12;;;;0;0;0;0
@@ -1795,7 +1795,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016/17;2016-12-03;11;IRT;Domicile;A. Bencharki;Tit.;89;;1.0;;0;0;0;0
 2016/17;2016-12-03;11;IRT;Domicile;F. Ondama;Tit.;66;;;;0;0;0;0
 2016/17;2016-12-03;11;IRT;Domicile;S. Saidi;Tit.;90;;;;0;0;0;0
-2016/17;2016-12-03;11;IRT;Domicile;W. Jibor;Tit.;90;2.0;;;0;0;0;0
+2016/17;2016-12-03;11;IRT;Domicile;W. Jibor;Tit.;90;2.0;;;0;0;1;0
 2016/17;2016-12-03;11;IRT;Domicile;R. El Hajhouj;Remp.;8;;;;0;0;0;0
 2016/17;2016-12-03;11;IRT;Domicile;A. Khadrouf;Remp.;1;;;;0;0;0;0
 2016/17;2016-12-03;11;IRT;Domicile;Tchikatara C.;Remp.;24;;;;0;0;0;0
@@ -1957,7 +1957,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016/17;2017-04-08;23;KAC;Domicile;M. Ounajem;Tit.;89;;;;0;0;0;0
 2016/17;2017-04-08;23;KAC;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2016/17;2017-04-08;23;KAC;Domicile;A. Bencharki;Tit.;74;;;;0;0;0;0
-2016/17;2017-04-08;23;KAC;Domicile;W. Jibor;Tit.;90;1.0;;;0;0;0;0
+2016/17;2017-04-08;23;KAC;Domicile;W. Jibor;Tit.;90;1.0;;;0;0;1;0
 2016/17;2017-04-08;23;KAC;Domicile;A. Khadrouf;Remp.;16;;;;0;0;0;0
 2016/17;2017-04-08;23;KAC;Domicile;A. El Hassouni;Remp.;3;;;;0;0;0;0
 2016/17;2017-04-08;23;KAC;Domicile;J. Ait Ben Idder;Remp.;1;;;;0;0;0;0
@@ -2025,7 +2025,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016/17;2017-05-07;27;HUSA;Domicile;M. Ounajem;Tit.;90;;;;0;0;0;0
 2016/17;2017-05-07;27;HUSA;Domicile;W. El Karti;Tit.;81;;;;0;0;0;0
 2016/17;2017-05-07;27;HUSA;Domicile;I. Haddad;Tit.;71;;;;0;0;0;0
-2016/17;2017-05-07;27;HUSA;Domicile;W. Jibor;Tit.;90;1.0;;;0;0;0;0
+2016/17;2017-05-07;27;HUSA;Domicile;W. Jibor;Tit.;90;1.0;;;0;0;1;0
 2016/17;2017-05-07;27;HUSA;Domicile;B. Nekkach;Remp.;19;;;;0;0;0;0
 2016/17;2017-05-07;27;HUSA;Domicile;F. Ondama;Remp.;12;;;;0;0;0;0
 2016/17;2017-05-07;27;HUSA;Domicile;A. Asbahi;Remp.;9;;;;0;0;0;0
@@ -2130,7 +2130,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2017/18;2017-11-22;4;DHJ;Domicile;A. Noussair;Tit.;90;;;;0;0;0;0
 2017/18;2017-11-22;4;DHJ;Domicile;B. Nekkach;Tit.;90;;;;0;0;0;0
 2017/18;2017-11-22;4;DHJ;Domicile;S. Saidi;Tit.;90;;;;0;0;0;0
-2017/18;2017-11-22;4;DHJ;Domicile;A. Khadrouf;Tit.;90;1.0;;;0;0;0;0
+2017/18;2017-11-22;4;DHJ;Domicile;A. Khadrouf;Tit.;90;1.0;;;0;0;1;0
 2017/18;2017-11-22;4;DHJ;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2017/18;2017-11-22;4;DHJ;Domicile;G. N. Daho;Tit.;45;;;;0;0;0;0
 2017/18;2017-11-22;4;DHJ;Domicile;A. Tighazoui;Tit.;77;;;;0;0;0;0
@@ -2144,8 +2144,8 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2017/18;2017-11-26;9;OCK;Extérieur;B. Nekkach;Tit.;90;;;;0;0;0;0
 2017/18;2017-11-26;9;OCK;Extérieur;S. Saidi;Tit.;68;;;;0;0;0;0
 2017/18;2017-11-26;9;OCK;Extérieur;W. El Karti;Tit.;89;1.0;;;0;0;0;0
-2017/18;2017-11-26;9;OCK;Extérieur;A. Tighazoui;Tit.;90;1.0;;;0;0;0;0
-2017/18;2017-11-26;9;OCK;Extérieur;M. Aoulad;Tit.;90;2.0;;;0;0;0;0
+2017/18;2017-11-26;9;OCK;Extérieur;A. Tighazoui;Tit.;90;1.0;;;0;0;1;0
+2017/18;2017-11-26;9;OCK;Extérieur;M. Aoulad;Tit.;90;2.0;;;0;0;1;0
 2017/18;2017-11-26;9;OCK;Extérieur;A. Khadrouf;Tit.;90;;;;0;0;0;0
 2017/18;2017-11-26;9;OCK;Extérieur;M. Nahiri;Remp.;22;;;;0;0;0;0
 2017/18;2017-11-26;9;OCK;Extérieur;G. N. Daho;Remp.;11;;;;0;0;0;0
@@ -2372,7 +2372,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2017/18;2018-04-02;23;RAC;Extérieur;M. Ounajem;Remp.;23;;;;0;0;0;0
 2017/18;2018-04-08;24;OCK;Domicile;Z. Laaroubi;Tit.;90;;;;0;0;0;0
 2017/18;2018-04-08;24;OCK;Domicile;A. Noussair;Tit.;90;;;;0;0;0;0
-2017/18;2018-04-08;24;OCK;Domicile;A. Atouchi;Tit.;90;1.0;;;0;0;0;0
+2017/18;2018-04-08;24;OCK;Domicile;A. Atouchi;Tit.;90;1.0;;;0;0;1;0
 2017/18;2018-04-08;24;OCK;Domicile;A. Kaoutari;Tit.;90;;;;0;0;0;0
 2017/18;2018-04-08;24;OCK;Domicile;M. Nahiri;Tit.;90;1.0;;;0;0;0;0
 2017/18;2018-04-08;24;OCK;Domicile;B. Nekkach;Tit.;90;;;;0;0;0;0
@@ -2475,7 +2475,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2017/18;2018-05-21;30;CAK;Domicile;S. Saidi;Tit.;90;;1.0;;0;0;0;0
 2017/18;2018-05-21;30;CAK;Domicile;W. El Karti;Tit.;67;;;;0;0;0;0
 2017/18;2018-05-21;30;CAK;Domicile;M. Ounajem;Tit.;79;;;;0;0;0;0
-2017/18;2018-05-21;30;CAK;Domicile;A. Tighazoui;Tit.;79;2.0;;;0;0;0;0
+2017/18;2018-05-21;30;CAK;Domicile;A. Tighazoui;Tit.;79;2.0;;;0;0;1;0
 2017/18;2018-05-21;30;CAK;Domicile;I. Haddad;Tit.;90;;;;0;0;0;0
 2017/18;2018-05-21;30;CAK;Domicile;B. Gadarine;Remp.;22;;;;0;0;0;0
 2017/18;2018-05-21;30;CAK;Domicile;A. Quintana;Remp.;29;;;;0;0;0;0
@@ -2493,7 +2493,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2018-09-07;1;OCS;Extérieur;G. Ouguechiguo;Tit.;90;;;;0;0;0;0
 2018/19;2018-09-07;1;OCS;Extérieur;M. Ounajem;Remp.;45;;1.0;;0;0;0;0
 2018/19;2018-09-07;1;OCS;Extérieur;W. El Karti;Remp.;38;;;;0;0;0;0
-2018/19;2018-09-07;1;OCS;Extérieur;A. El Hassouni;Remp.;45;1.0;;;0;0;0;0
+2018/19;2018-09-07;1;OCS;Extérieur;A. El Hassouni;Remp.;45;1.0;;;0;0;1;0
 2018/19;2018-10-21;5;MCO;Domicile;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
 2018/19;2018-10-21;5;MCO;Domicile;A. Noussair;Tit.;90;;;;0;0;0;0
 2018/19;2018-10-21;5;MCO;Domicile;A. Dari;Tit.;90;;;;0;0;0;0
@@ -2630,7 +2630,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2018-12-26;9;HUSA;Domicile;M. Ounajem;Tit.;89;;;;0;0;0;0
 2018/19;2018-12-26;9;HUSA;Domicile;A. Tighazoui;Tit.;77;1.0;;;0;0;0;0
 2018/19;2018-12-26;9;HUSA;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
-2018/19;2018-12-26;9;HUSA;Domicile;M. Babtondé;Tit.;69;1.0;;;0;0;0;0
+2018/19;2018-12-26;9;HUSA;Domicile;M. Babtondé;Tit.;69;1.0;;;0;0;1;0
 2018/19;2018-12-26;9;HUSA;Domicile;I. Haddad;Remp.;13;;;;0;0;0;0
 2018/19;2018-12-26;9;HUSA;Domicile;W. Jibor;Remp.;21;;1.0;;0;0;0;0
 2018/19;2018-12-26;9;HUSA;Domicile;B. Gadarine;Remp.;1;;1.0;;0;0;0;0
@@ -2676,13 +2676,13 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2019-01-24;14;IRT;Extérieur;W. Jibor;Remp.;24;;;;0;0;0;0
 2018/19;2019-01-24;14;IRT;Extérieur;H. El Wasti;Remp.;9;;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
-2018/19;2019-01-27;15;KACM;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2018/19;2019-01-27;15;KACM;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2018/19;2019-01-27;15;KACM;Domicile;A. Dari;Tit.;90;1.0;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;B. Gadarine;Tit.;90;;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;A. Noussair;Tit.;90;;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;B. Nekkach;Tit.;90;;1.0;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;S. Saidi;Tit.;45;;;;0;0;0;0
-2018/19;2019-01-27;15;KACM;Domicile;M. Ounajem;Tit.;90;1.0;;;0;0;0;0
+2018/19;2019-01-27;15;KACM;Domicile;M. Ounajem;Tit.;90;1.0;;;0;0;1;0
 2018/19;2019-01-27;15;KACM;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;I. Haddad;Tit.;88;;;;0;0;0;0
 2018/19;2019-01-27;15;KACM;Domicile;Z. El-Moutaraji;Tit.;62;;;;0;0;0;0
@@ -2708,7 +2708,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2019-02-17;18;FUS;Extérieur;A. Dari;Tit.;90;;;;0;0;0;0
 2018/19;2019-02-17;18;FUS;Extérieur;B. Gadarine;Tit.;90;;;;0;0;0;0
 2018/19;2019-02-17;18;FUS;Extérieur;A. Noussair;Tit.;90;;;;0;0;0;0
-2018/19;2019-02-17;18;FUS;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2018/19;2019-02-17;18;FUS;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2018/19;2019-02-17;18;FUS;Extérieur;A. Tighazoui;Tit.;50;;;;0;0;0;0
 2018/19;2019-02-17;18;FUS;Extérieur;A. El Hassouni;Tit.;89;;1.0;;0;0;0;0
 2018/19;2019-02-17;18;FUS;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
@@ -2839,7 +2839,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2019-05-10;26;FAR;Extérieur;B. Nekkach;Tit.;90;;1.0;;0;0;0;0
 2018/19;2019-05-10;26;FAR;Extérieur;I. Haddad;Tit.;90;;1.0;;0;0;0;0
 2018/19;2019-05-10;26;FAR;Extérieur;B. Aouk;Tit.;83;;1.0;;0;0;0;0
-2018/19;2019-05-10;26;FAR;Extérieur;W. Jibor;Tit.;73;1.0;;;0;0;0;0
+2018/19;2019-05-10;26;FAR;Extérieur;W. Jibor;Tit.;73;1.0;;;0;0;1;0
 2018/19;2019-05-10;26;FAR;Extérieur;Y. Jabrane;Remp.;21;;1.0;;0;0;0;0
 2018/19;2019-05-10;26;FAR;Extérieur;A. El Hassouni;Remp.;7;;;;0;0;0;0
 2018/19;2019-05-10;26;FAR;Extérieur;Z. El-Moutaraji;Remp.;17;;;;0;0;0;0
@@ -2887,7 +2887,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2019-06-05;27;OCK;Domicile;M. Babtondé;Remp.;18;;;;0;0;0;0
 2018/19;2019-06-09;30;KACM;Extérieur;B. Benachour;Tit.;56;;1.0;;0;0;0;0
 2018/19;2019-06-09;30;KACM;Extérieur;A. Noussair;Tit.;90;;;;0;0;0;0
-2018/19;2019-06-09;30;KACM;Extérieur;M. Nahiri;Tit.;90;1.0;;;0;0;0;0
+2018/19;2019-06-09;30;KACM;Extérieur;M. Nahiri;Tit.;90;1.0;;;0;0;1;0
 2018/19;2019-06-09;30;KACM;Extérieur;M. Ouatara;Tit.;90;;1.0;;0;0;0;0
 2018/19;2019-06-09;30;KACM;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
 2018/19;2019-06-09;30;KACM;Extérieur;Y. Jabrane;Tit.;90;;;;0;0;0;0
@@ -2903,7 +2903,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2019-10-06;1;DHJ;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
 2019/20;2019-10-06;1;DHJ;Extérieur;A. Dari;Tit.;90;;;;0;0;0;0
 2019/20;2019-10-06;1;DHJ;Extérieur;C.I. Comara;Tit.;90;;;;0;0;0;0
-2019/20;2019-10-06;1;DHJ;Extérieur;M. Nahiri;Tit.;90;1.0;;;0;0;0;0
+2019/20;2019-10-06;1;DHJ;Extérieur;M. Nahiri;Tit.;90;1.0;;;0;0;1;0
 2019/20;2019-10-06;1;DHJ;Extérieur;S. Saidi;Tit.;90;;;;0;0;0;0
 2019/20;2019-10-06;1;DHJ;Extérieur;B. Nekkach;Tit.;90;;;;0;0;0;0
 2019/20;2019-10-06;1;DHJ;Extérieur;W. El Karti;Tit.;71;;;;0;0;0;0
@@ -2994,7 +2994,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2019-12-15;7;FAR;Domicile;M. Babtondé;Tit.;46;;1.0;;0;0;0;0
 2019/20;2019-12-15;7;FAR;Domicile;I. Haddad;Tit.;90;;;;0;0;0;0
 2019/20;2019-12-15;7;FAR;Domicile;A. El Kaabi;Tit.;90;;;;0;0;0;0
-2019/20;2019-12-15;7;FAR;Domicile;B. Aouk;Remp.;44;1.0;;;0;0;0;0
+2019/20;2019-12-15;7;FAR;Domicile;B. Aouk;Remp.;44;1.0;;;0;0;1;0
 2019/20;2019-12-15;7;FAR;Domicile;W. El Karti;Remp.;70;;;;0;0;0;0
 2019/20;2019-12-15;7;FAR;Domicile;M. Saidani;Remp.;5;;;;0;0;0;0
 2019/20;2019-12-18;8;RBM;Extérieur;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
@@ -3045,7 +3045,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-01-05;9;RCAZ;Domicile;B. Gadarine;Tit.;90;;1.0;;0;0;0;0
 2019/20;2020-01-05;9;RCAZ;Domicile;S. Kerkache;Tit.;46;;;;0;0;0;0
 2019/20;2020-01-05;9;RCAZ;Domicile;B. Nekkach;Tit.;90;;;;0;0;0;0
-2019/20;2020-01-05;9;RCAZ;Domicile;B. Aouk;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-01-05;9;RCAZ;Domicile;B. Aouk;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-01-05;9;RCAZ;Domicile;A. El Hassouni;Tit.;90;;;;0;0;0;0
 2019/20;2020-01-05;9;RCAZ;Domicile;A. Tighazoui;Tit.;46;;;;0;0;0;0
 2019/20;2020-01-05;9;RCAZ;Domicile;K. Kassenguo;Tit.;80;;;;0;0;0;0
@@ -3057,7 +3057,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-01-16;13;HUSA;Domicile;H. Asrir;Tit.;90;1.0;;;0;0;0;0
 2019/20;2020-01-16;13;HUSA;Domicile;M. Nahiri;Tit.;55;;;;0;0;0;0
 2019/20;2020-01-16;13;HUSA;Domicile;B. Gadarine;Tit.;90;;1.0;;0;0;0;0
-2019/20;2020-01-16;13;HUSA;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-01-16;13;HUSA;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-01-16;13;HUSA;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2019/20;2020-01-16;13;HUSA;Domicile;A. El Hassouni;Tit.;62;;;;0;0;0;0
 2019/20;2020-01-16;13;HUSA;Domicile;B. Aouk;Tit.;90;;1.0;;0;0;0;0
@@ -3085,7 +3085,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-02-06;14;RCOZ;Extérieur;C.I. Comara;Tit.;90;;;;0;0;0;0
 2019/20;2020-02-06;14;RCOZ;Extérieur;H. Asrir;Tit.;90;;;;0;0;0;0
 2019/20;2020-02-06;14;RCOZ;Extérieur;Y. Attiatallah;Tit.;80;;;;0;0;0;0
-2019/20;2020-02-06;14;RCOZ;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-02-06;14;RCOZ;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-02-06;14;RCOZ;Extérieur;B. Nekkach;Tit.;90;;1.0;;0;0;0;0
 2019/20;2020-02-06;14;RCOZ;Extérieur;A. El Amloud;Tit.;33;;;;0;0;0;0
 2019/20;2020-02-06;14;RCOZ;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
@@ -3141,7 +3141,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-03-12;18;IRT;Extérieur;C.I. Comara;Tit.;90;;;;0;0;0;0
 2019/20;2020-03-12;18;IRT;Extérieur;H. Asrir;Tit.;90;;;;0;0;0;0
 2019/20;2020-03-12;18;IRT;Extérieur;M. Nahiri;Tit.;90;1.0;;;0;0;0;0
-2019/20;2020-03-12;18;IRT;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2019/20;2020-03-12;18;IRT;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2019/20;2020-03-12;18;IRT;Extérieur;B. Nekkach;Tit.;90;;;;0;0;0;0
 2019/20;2020-03-12;18;IRT;Extérieur;B. Aouk;Tit.;75;;1.0;;0;0;0;0
 2019/20;2020-03-12;18;IRT;Extérieur;W. El Karti;Tit.;86;;;;0;0;0;0
@@ -3222,7 +3222,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-09-16;23;RBM;Domicile;I. Haddad;Tit.;90;1.0;;;0;0;0;0
 2019/20;2020-09-16;23;RBM;Domicile;K. Kassenguo;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-16;23;RBM;Domicile;S. Saidi;Tit.;65;;;;0;0;0;0
-2019/20;2020-09-16;23;RBM;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-09-16;23;RBM;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-09-16;23;RBM;Domicile;M. Saidani;Remp.;2;;;;0;0;0;0
 2019/20;2020-09-16;23;RBM;Domicile;W. El Karti;Remp.;25;;1.0;;0;0;0;0
 2019/20;2020-09-16;23;RBM;Domicile;Y. Chaina;Remp.;15;;;;0;0;0;0
@@ -3237,7 +3237,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-09-20;24;RCAZ;Extérieur;K. Kassenguo;Tit.;77;;;;0;0;0;0
 2019/20;2020-09-20;24;RCAZ;Extérieur;M. Rahim;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-20;24;RCAZ;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
-2019/20;2020-09-20;24;RCAZ;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2019/20;2020-09-20;24;RCAZ;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2019/20;2020-09-20;24;RCAZ;Extérieur;H. El Bahja;Remp.;13;;1.0;;0;0;0;0
 2019/20;2020-09-20;24;RCAZ;Extérieur;Y. Attiatallah;Remp.;19;;;;0;0;0;0
 2019/20;2020-09-20;24;RCAZ;Extérieur;Z. El-Moutaraji;Remp.;7;;;;0;0;0;0
@@ -3265,7 +3265,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-09-27;26;MAT;Extérieur;S. Saidi;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-27;26;MAT;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-27;26;MAT;Extérieur;Y. Attiatallah;Tit.;90;;;;0;0;0;0
-2019/20;2020-09-27;26;MAT;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2019/20;2020-09-27;26;MAT;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2019/20;2020-09-27;26;MAT;Extérieur;H. Asrir;Remp.;10;;1.0;;0;0;0;0
 2019/20;2020-09-27;26;MAT;Extérieur;Z. El-Moutaraji;Remp.;2;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;A. El Hassouni;Tit.;62;;;;0;0;0;0
@@ -3274,11 +3274,11 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-09-30;27;OCS;Domicile;B. Aouk;Tit.;90;2.0;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;I. Najm Eddine;Tit.;88;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;I. Haddad;Tit.;83;;;;0;0;0;0
-2019/20;2020-09-30;27;OCS;Domicile;K. Kassenguo;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-09-30;27;OCS;Domicile;K. Kassenguo;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-09-30;27;OCS;Domicile;S. Saidi;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;Y. Attiatallah;Tit.;90;;;;0;0;0;0
-2019/20;2020-09-30;27;OCS;Domicile;Y. Jabrane;Tit.;83;1.0;;;0;0;0;0
+2019/20;2020-09-30;27;OCS;Domicile;Y. Jabrane;Tit.;83;1.0;;;0;0;1;0
 2019/20;2020-09-30;27;OCS;Domicile;A. Mouddne;Remp.;2;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;G. Jamil;Remp.;7;;;;0;0;0;0
 2019/20;2020-09-30;27;OCS;Domicile;H. Asrir;Remp.;28;;;;0;0;0;0
@@ -3293,7 +3293,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-10-04;28;HUSA;Extérieur;S. Saidi;Tit.;90;;;;0;0;0;0
 2019/20;2020-10-04;28;HUSA;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
 2019/20;2020-10-04;28;HUSA;Extérieur;Y. Chaina;Tit.;85;;;;0;0;0;0
-2019/20;2020-10-04;28;HUSA;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2019/20;2020-10-04;28;HUSA;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2019/20;2020-10-04;28;HUSA;Extérieur;A. Noussair;Remp.;5;;;;0;0;0;0
 2019/20;2020-10-04;28;HUSA;Extérieur;G. J. Magbi;Remp.;28;;;;0;0;0;0
 2019/20;2020-10-07;29;RCOZ;Domicile;A. El Hassouni;Tit.;82;1.0;;;0;0;0;0
@@ -3358,7 +3358,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2020-12-09;2;DHJ;Extérieur;S. Msuva;Remp.;13;;;;0;0;0;0
 2020/21;2020-12-12;3;OCS;Extérieur;A. Aboulfath;Tit.;90;;1.0;;0;0;0;0
 2020/21;2020-12-12;3;OCS;Extérieur;A. Dari;Tit.;51;;;1.0;0;0;0;0
-2020/21;2020-12-12;3;OCS;Extérieur;A. El Kaabi;Tit.;90;;;;0;0;0;0
+2020/21;2020-12-12;3;OCS;Extérieur;A. El Kaabi;Tit.;90;;;;0;0;0;1
 2020/21;2020-12-12;3;OCS;Extérieur;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
 2020/21;2020-12-12;3;OCS;Extérieur;B. Aouk;Tit.;46;;;;0;0;0;0
 2020/21;2020-12-12;3;OCS;Extérieur;M. Rahim;Tit.;90;;;;0;0;0;0
@@ -3378,7 +3378,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2020-12-19;4;HUSA;Domicile;A. Serrhat;Tit.;90;;;;0;0;0;0
 2020/21;2020-12-19;4;HUSA;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2020/21;2020-12-19;4;HUSA;Domicile;B. Aouk;Tit.;70;;;;0;0;0;0
-2020/21;2020-12-19;4;HUSA;Domicile;M. Ellafi;Tit.;70;1.0;;;0;0;0;0
+2020/21;2020-12-19;4;HUSA;Domicile;M. Ellafi;Tit.;70;1.0;;;0;0;1;0
 2020/21;2020-12-19;4;HUSA;Domicile;A. El Kaabi;Tit.;89;;;;0;0;0;0
 2020/21;2020-12-19;4;HUSA;Domicile;S. Msuva;Tit.;89;1.0;;;0;0;0;0
 2020/21;2020-12-19;4;HUSA;Domicile;A. El Amloud;Remp.;55;1.0;;;0;0;0;0
@@ -3407,7 +3407,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-02-16;6;FUS;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
 2020/21;2021-02-16;6;FUS;Domicile;Y. Jabrane;Tit.;89;;1.0;;0;0;0;0
 2020/21;2021-02-16;6;FUS;Domicile;A. El Hassouni;Tit.;59;;;;0;0;0;0
-2020/21;2021-02-16;6;FUS;Domicile;A. El Kaabi;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-02-16;6;FUS;Domicile;A. El Kaabi;Tit.;90;1.0;;;0;0;1;0
 2020/21;2021-02-16;6;FUS;Domicile;S. Msuva;Tit.;59;;;;0;0;0;0
 2020/21;2021-02-16;6;FUS;Domicile;M. Ellafi;Tit.;86;1.0;;;0;0;0;0
 2020/21;2021-02-16;6;FUS;Domicile;C.I. Comara;Remp.;1;;;;0;0;0;0
@@ -3522,10 +3522,10 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-05-02;8;RSB;Domicile;H. Ait Allal;Tit.;90;;;;0;0;0;0
 2020/21;2021-05-02;8;RSB;Domicile;I. Sioudi;Tit.;39;;;;0;0;0;0
 2020/21;2021-05-02;8;RSB;Domicile;M. Ellafi;Tit.;78;;;;0;0;0;0
-2020/21;2021-05-02;8;RSB;Domicile;M. Ounajem;Tit.;78;1.0;;;0;0;0;0
+2020/21;2021-05-02;8;RSB;Domicile;M. Ounajem;Tit.;78;1.0;;;0;0;1;0
 2020/21;2021-05-02;8;RSB;Domicile;W. El Karti;Tit.;90;1.0;;;0;0;0;0
 2020/21;2021-05-02;8;RSB;Domicile;Y. Attiatallah;Tit.;85;;1.0;;0;0;0;0
-2020/21;2021-05-02;8;RSB;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-05-02;8;RSB;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2020/21;2021-05-02;8;RSB;Domicile;A. Haimoud;Remp.;12;;;;0;0;0;0
 2020/21;2021-05-02;8;RSB;Domicile;B. Aouk;Remp.;5;;;;0;0;0;0
 2020/21;2021-05-02;8;RSB;Domicile;B. Gadarine;Remp.;5;;;;0;0;0;0
@@ -3624,7 +3624,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-06-13;19;HUSA;Extérieur;A. Dari;Tit.;90;1.0;1.0;;0;0;0;0
 2020/21;2021-06-13;19;HUSA;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
 2020/21;2021-06-13;19;HUSA;Extérieur;A. El Hassouni;Tit.;89;;1.0;;0;0;0;0
-2020/21;2021-06-13;19;HUSA;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-06-13;19;HUSA;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;1;0
 2020/21;2021-06-13;19;HUSA;Extérieur;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
 2020/21;2021-06-13;19;HUSA;Extérieur;M. Ellafi;Tit.;70;1.0;;;0;0;0;0
 2020/21;2021-06-13;19;HUSA;Extérieur;M. Ounajem;Tit.;89;;;;0;0;0;0
@@ -3676,7 +3676,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-06-30;24;MAT;Domicile;Y. Jabrane;Tit.;58;;;;0;0;0;0
 2020/21;2021-06-30;24;MAT;Domicile;W. El Karti;Tit.;90;1.0;;;0;0;0;0
 2020/21;2021-06-30;24;MAT;Domicile;Z. El-Moutaraji;Tit.;66;;;;0;0;0;0
-2020/21;2021-06-30;24;MAT;Domicile;A. El Kaabi;Tit.;90;2.0;;;0;0;0;0
+2020/21;2021-06-30;24;MAT;Domicile;A. El Kaabi;Tit.;90;2.0;;;0;0;1;0
 2020/21;2021-06-30;24;MAT;Domicile;M. Ounajem;Tit.;76;;;;0;0;0;0
 2020/21;2021-06-30;24;MAT;Domicile;B. Gadarine;Remp.;44;;;;0;0;0;0
 2020/21;2021-06-30;24;MAT;Domicile;S. Saidi;Remp.;32;;;;0;0;0;0
@@ -3692,7 +3692,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-07-03;25;RCA;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
 2020/21;2021-07-03;25;RCA;Extérieur;A. El Hassouni;Tit.;78;;;;0;0;0;0
 2020/21;2021-07-03;25;RCA;Extérieur;M. Ounajem;Tit.;77;;;;0;0;0;0
-2020/21;2021-07-03;25;RCA;Extérieur;A. El Kaabi;Tit.;89;;;;0;0;0;0
+2020/21;2021-07-03;25;RCA;Extérieur;A. El Kaabi;Tit.;89;;;;0;0;0;1
 2020/21;2021-07-03;25;RCA;Extérieur;M. Ellafi;Tit.;63;;;;0;0;0;0
 2020/21;2021-07-03;25;RCA;Extérieur;M. Rahim;Remp.;1;;1.0;;0;0;0;0
 2020/21;2021-07-03;25;RCA;Extérieur;S. Msuva;Remp.;12;;;;0;0;0;0
@@ -3745,7 +3745,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-07-24;29;SCCM;Extérieur;A. Aboulfath;Tit.;89;;;;0;0;0;0
 2020/21;2021-07-24;29;SCCM;Extérieur;A. Dari;Tit.;90;;;;0;0;0;0
 2020/21;2021-07-24;29;SCCM;Extérieur;A. El Hassouni;Tit.;62;;;;0;0;0;0
-2020/21;2021-07-24;29;SCCM;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-07-24;29;SCCM;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;0;1
 2020/21;2021-07-24;29;SCCM;Extérieur;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
 2020/21;2021-07-24;29;SCCM;Extérieur;H. Ait Allal;Tit.;90;;;;0;0;0;0
 2020/21;2021-07-24;29;SCCM;Extérieur;S. Msuva;Tit.;62;;;;0;0;0;0
@@ -3830,7 +3830,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2021-09-29;4;CAYB;Domicile;S. Msuva;Tit.;70;;;;0;0;0;0
 2021/22;2021-09-29;4;CAYB;Domicile;W. El Karti;Tit.;90;1.0;;;0;0;0;0
 2021/22;2021-09-29;4;CAYB;Domicile;Y. Attiatallah;Tit.;90;;;;0;0;0;0
-2021/22;2021-09-29;4;CAYB;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2021/22;2021-09-29;4;CAYB;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2021/22;2021-09-29;4;CAYB;Domicile;Z. El-Moutaraji;Tit.;84;;;;0;0;0;0
 2021/22;2021-09-29;4;CAYB;Domicile;A. El Amloud;Remp.;21;;;;0;0;0;0
 2021/22;2021-09-29;4;CAYB;Domicile;G. Mbenza;Remp.;20;1.0;;;0;0;0;0
@@ -4082,7 +4082,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2022-03-05;20;SCCM;Domicile;M. Ellafi;Remp.;21;1.0;;;0;0;0;0
 2021/22;2022-04-27;21;OCS;Extérieur;A. Dari;Tit.;90;;;;0;0;0;0
 2021/22;2022-04-27;21;OCS;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
-2021/22;2022-04-27;21;OCS;Extérieur;A. El Hassouni;Tit.;90;1.0;;;0;0;0;0
+2021/22;2022-04-27;21;OCS;Extérieur;A. El Hassouni;Tit.;90;1.0;;;0;0;1;0
 2021/22;2022-04-27;21;OCS;Extérieur;A. Haimoud;Tit.;73;;;;0;0;0;0
 2021/22;2022-04-27;21;OCS;Extérieur;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
 2021/22;2022-04-27;21;OCS;Extérieur;B. Aouk;Tit.;62;;;;0;0;0;0
@@ -4104,7 +4104,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2022-04-30;22;FAR;Domicile;J. Daoudi;Tit.;73;;1.0;;0;0;0;0
 2021/22;2022-04-30;22;FAR;Domicile;M. Ellafi;Tit.;46;;;;0;0;0;0
 2021/22;2022-04-30;22;FAR;Domicile;Y. Attiatallah;Tit.;90;;;;0;0;0;0
-2021/22;2022-04-30;22;FAR;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2021/22;2022-04-30;22;FAR;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2021/22;2022-04-30;22;FAR;Domicile;Z. El-Moutaraji;Tit.;87;;;;0;0;0;0
 2021/22;2022-04-30;22;FAR;Domicile;A. Haimoud;Remp.;2;1.0;;;0;0;0;0
 2021/22;2022-04-30;22;FAR;Domicile;A. Serrhat;Remp.;17;;;;0;0;0;0
@@ -4167,7 +4167,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2022-06-19;26;JSS;Domicile;G. Mbenza;Tit.;83;1.0;;;0;0;0;0
 2021/22;2022-06-19;26;JSS;Domicile;R. Jaadi;Tit.;67;;;;0;0;0;0
 2021/22;2022-06-19;26;JSS;Domicile;Y. Attiatallah;Tit.;68;;;;0;0;0;0
-2021/22;2022-06-19;26;JSS;Domicile;Y. Jabrane;Tit.;83;1.0;;;0;0;0;0
+2021/22;2022-06-19;26;JSS;Domicile;Y. Jabrane;Tit.;83;1.0;;;0;0;1;0
 2021/22;2022-06-19;26;JSS;Domicile;Z. El-Moutaraji;Tit.;68;;;;0;0;0;0
 2021/22;2022-06-19;26;JSS;Domicile;A. Serrhat;Remp.;23;;;;0;0;0;0
 2021/22;2022-06-19;26;JSS;Domicile;J. Daoudi;Remp.;22;;;;0;0;0;0
@@ -4320,7 +4320,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2022-10-23;6;RCA;Domicile;R. Jaadi;Tit.;90;;;;0;0;0;0
 2022/23;2022-10-23;6;RCA;Domicile;S. Bouhra;Tit.;72;;;;0;0;0;0
 2022/23;2022-10-23;6;RCA;Domicile;Y. Attiatallah;Tit.;90;;1.0;;0;0;0;0
-2022/23;2022-10-23;6;RCA;Domicile;Y. Jabrane;Tit.;90;;;;0;0;0;0
+2022/23;2022-10-23;6;RCA;Domicile;Y. Jabrane;Tit.;90;;;;0;0;0;1
 2022/23;2022-10-23;6;RCA;Domicile;A. Farhane;Remp.;1;;;;0;0;0;0
 2022/23;2022-10-23;6;RCA;Domicile;A. Haimoud;Remp.;18;;;;0;0;0;0
 2022/23;2022-10-23;6;RCA;Domicile;H. Ahaddad;Remp.;1;;;;0;0;0;0
@@ -4349,7 +4349,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;S. Bouhra;Tit.;61;;;;0;0;0;0
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;A. El Hassouni;Tit.;90;;;;0;0;0;0
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;M. Ounajem;Tit.;90;;;;0;0;0;0
-2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;B. Sambo;Tit.;90;;;;0;0;0;0
+2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;B. Sambo;Tit.;90;;;;0;0;0;1
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;A. El Amloud;Remp.;15;;;;0;0;0;0
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;A. Haimoud;Remp.;29;;;;0;0;0;0
 2022/23;2022-11-06;8;UTS-TOUARGA;Domicile;I. El-Moutaraji;Remp.;11;;;;0;0;0;0
@@ -4369,7 +4369,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2022-12-29;9;FAR;Extérieur;S. Benyachou;Remp.;34;;;;0;0;0;0
 2022/23;2022-12-29;9;FAR;Extérieur;S. Bouhra;Remp.;34;;;;0;0;0;0
 2022/23;2023-01-05;10;SCCM;Domicile;A. El Amloud;Tit.;82;;;;0;0;0;0
-2022/23;2023-01-05;10;SCCM;Domicile;A. El Hassouni;Tit.;90;1.0;;;0;0;0;0
+2022/23;2023-01-05;10;SCCM;Domicile;A. El Hassouni;Tit.;90;1.0;;;0;0;1;0
 2022/23;2023-01-05;10;SCCM;Domicile;A. Farhane;Tit.;71;;1.0;;0;0;0;0
 2022/23;2023-01-05;10;SCCM;Domicile;A. Zola;Tit.;90;;;;0;0;0;0
 2022/23;2023-01-05;10;SCCM;Domicile;B. Sambo;Tit.;64;;;;0;0;0;0
@@ -4546,7 +4546,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2023-04-06;21;RCA;Extérieur;A. Farhane;Tit.;90;;1.0;;0;0;0;0
 2022/23;2023-04-06;21;RCA;Extérieur;A. Zola;Tit.;90;1.0;;;0;0;0;0
 2022/23;2023-04-06;21;RCA;Extérieur;J. Daoudi;Tit.;70;;;;0;0;0;0
-2022/23;2023-04-06;21;RCA;Extérieur;A. El Hassouni;Tit.;90;1.0;1.0;;0;0;0;0
+2022/23;2023-04-06;21;RCA;Extérieur;A. El Hassouni;Tit.;90;1.0;1.0;;0;0;1;0
 2022/23;2023-04-06;21;RCA;Extérieur;Y. Jabrane;Tit.;90;;1.0;;0;0;0;0
 2022/23;2023-04-06;21;RCA;Extérieur;S. Bouhra;Tit.;63;;;;0;0;0;0
 2022/23;2023-04-06;21;RCA;Extérieur;H. Boussefiane;Tit.;63;;;;0;0;0;0
@@ -4652,7 +4652,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2023-06-17;28;OCS;Domicile;A. El Amloud;Tit.;90;;;;0;0;0;0
 2022/23;2023-06-17;28;OCS;Domicile;Y. Nadrani;Tit.;90;;;;0;0;0;0
 2022/23;2023-06-17;28;OCS;Domicile;J. Daoudi;Tit.;63;1.0;1.0;;0;0;0;0
-2022/23;2023-06-17;28;OCS;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2022/23;2023-06-17;28;OCS;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2022/23;2023-06-17;28;OCS;Domicile;S. Bouhra;Tit.;90;;;;0;0;0;0
 2022/23;2023-06-17;28;OCS;Domicile;H. Boussefiane;Tit.;89;;;;0;0;0;0
 2022/23;2023-06-17;28;OCS;Domicile;M. Ounajem;Tit.;82;;;;0;0;0;0
@@ -4682,7 +4682,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2023-06-23;30;MAS;Extérieur;A. El Amloud;Tit.;89;;;;0;0;0;0
 2022/23;2023-06-23;30;MAS;Extérieur;Y. Nadrani;Tit.;90;;;;0;0;0;0
 2022/23;2023-06-23;30;MAS;Extérieur;R. Jaadi;Tit.;90;;;;0;0;0;0
-2022/23;2023-06-23;30;MAS;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2022/23;2023-06-23;30;MAS;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2022/23;2023-06-23;30;MAS;Extérieur;S. Bouhra;Tit.;78;;;;0;0;0;0
 2022/23;2023-06-23;30;MAS;Extérieur;H. Boussefiane;Tit.;73;1.0;;;0;0;0;0
 2022/23;2023-06-23;30;MAS;Extérieur;M. Ounajem;Tit.;90;;;;0;0;0;0
@@ -4804,7 +4804,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2024-09-14;2;MAT;Domicile;O. Zemraoui;Tit.;58;;;;0;0;0;0
 2024/25;2024-09-14;2;MAT;Domicile;C. Mailoula;Tit.;90;;;;0;0;0;0
 2024/25;2024-09-14;2;MAT;Domicile;M. Raihi;Tit.;69;;;;0;0;0;0
-2024/25;2024-09-14;2;MAT;Domicile;N. Chadli;Tit.;90;1.0;;;0;0;0;0
+2024/25;2024-09-14;2;MAT;Domicile;N. Chadli;Tit.;90;1.0;;;0;0;1;0
 2024/25;2024-09-14;2;MAT;Domicile;O. Mahrouss;Tit.;85;;;;0;0;0;0
 2024/25;2024-09-14;2;MAT;Domicile;H. Essakhi;Tit.;84;;;;0;0;0;0
 2024/25;2024-09-14;2;MAT;Domicile;Pedrinhio;Remp.;5;;;;0;0;0;0
@@ -4865,7 +4865,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2024-10-19;6;SCCM;Domicile;J. Harkass;Tit.;90;1.0;;;0;0;0;0
 2024/25;2024-10-19;6;SCCM;Domicile;A. Dirani;Tit.;90;;;;0;0;0;0
 2024/25;2024-10-19;6;SCCM;Domicile;N. Chadli;Tit.;90;;;;0;0;0;0
-2024/25;2024-10-19;6;SCCM;Domicile;M. Niang;Tit.;87;2.0;;;0;0;0;0
+2024/25;2024-10-19;6;SCCM;Domicile;M. Niang;Tit.;87;2.0;;;0;0;1;0
 2024/25;2024-10-19;6;SCCM;Domicile;H. Essakhi;Tit.;90;;;;0;0;0;0
 2024/25;2024-10-19;6;SCCM;Domicile;W. Nassi;Tit.;78;;;;0;0;0;0
 2024/25;2024-10-19;6;SCCM;Domicile;Pedrinhio;Tit.;65;;1.0;;0;0;0;0
@@ -4883,7 +4883,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2024-10-23;7;CODM;Extérieur;W. Nassi;Tit.;59;;;;0;0;0;0
 2024/25;2024-10-23;7;CODM;Extérieur;Pedrinhio;Tit.;59;;;;0;0;0;0
 2024/25;2024-10-23;7;CODM;Extérieur;O. Mahrouss;Tit.;90;;1.0;;0;0;0;0
-2024/25;2024-10-23;7;CODM;Extérieur;M. Niang;Tit.;90;;;;0;0;0;0
+2024/25;2024-10-23;7;CODM;Extérieur;M. Niang;Tit.;90;;;;0;0;0;1
 2024/25;2024-10-23;7;CODM;Extérieur;N. Chadli;Tit.;90;;;;0;0;0;0
 2024/25;2024-10-23;7;CODM;Extérieur;Arthur W.;Tit.;45;;;;0;0;0;0
 2024/25;2024-10-23;7;CODM;Extérieur;A. Sidi Bouna;Remp.;31;;;;0;0;0;0
@@ -5037,7 +5037,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-01-04;17;MAT;Extérieur;A. Bouchta;Tit.;89;;1.0;;0;0;0;0
 2024/25;2025-01-04;17;MAT;Extérieur;A. Boutouil;Tit.;90;;1.0;;0;0;0;0
 2024/25;2025-01-04;17;MAT;Extérieur;J. Harkass;Tit.;90;;1.0;;0;0;0;0
-2024/25;2025-01-04;17;MAT;Extérieur;M. Raihi;Tit.;80;2.0;;;0;0;0;0
+2024/25;2025-01-04;17;MAT;Extérieur;M. Raihi;Tit.;80;2.0;;;0;0;1;0
 2024/25;2025-01-04;17;MAT;Extérieur;A. Sidi Bouna;Tit.;70;;;;0;0;0;0
 2024/25;2025-01-04;17;MAT;Extérieur;H. Essakhi;Tit.;90;;;;0;0;0;0
 2024/25;2025-01-04;17;MAT;Extérieur;I. El-Moutaraji;Tit.;90;;;;0;0;0;0
@@ -5053,7 +5053,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;A. Bouchta;Tit.;90;;;;0;0;0;0
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;A. Boutouil;Tit.;90;;1.0;;0;0;0;0
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;J. Harkass;Tit.;90;;;;0;0;0;0
-2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;M. Raihi;Tit.;76;1.0;;;0;0;0;0
+2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;M. Raihi;Tit.;76;1.0;;;0;0;1;0
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;A. Sidi Bouna;Tit.;76;;1.0;;0;0;0;0
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;H. Essakhi;Tit.;61;;;;0;0;0;0
 2024/25;2025-01-12;18;UTS-TOUARGA;Domicile;I. El-Moutaraji;Tit.;90;;;;0;0;0;0
@@ -5069,7 +5069,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-01-19;19;DHJ;Extérieur;A. Bouchta;Tit.;90;;;;0;0;0;0
 2024/25;2025-01-19;19;DHJ;Extérieur;A. Dirani;Tit.;76;;1.0;;0;0;0;0
 2024/25;2025-01-19;19;DHJ;Extérieur;J. Harkass;Tit.;90;;;;0;0;0;0
-2024/25;2025-01-19;19;DHJ;Extérieur;M. Raihi;Tit.;76;1.0;;;0;0;0;0
+2024/25;2025-01-19;19;DHJ;Extérieur;M. Raihi;Tit.;76;1.0;;;0;0;1;0
 2024/25;2025-01-19;19;DHJ;Extérieur;S. Bouhra;Tit.;61;;;;0;0;0;0
 2024/25;2025-01-19;19;DHJ;Extérieur;M. Moubarik;Tit.;90;;;;0;0;0;0
 2024/25;2025-01-19;19;DHJ;Extérieur;I. El-Moutaraji;Tit.;90;;1.0;;0;0;0;0
@@ -5101,7 +5101,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-02-15;21;SCCM;Extérieur;Z. Nassik;Tit.;90;;;;0;0;0;0
 2024/25;2025-02-15;21;SCCM;Extérieur;A. Boutouil;Tit.;90;;;;0;0;0;0
 2024/25;2025-02-15;21;SCCM;Extérieur;J. Harkass;Tit.;90;;;;0;0;0;0
-2024/25;2025-02-15;21;SCCM;Extérieur;M. Raihi;Tit.;77;1.0;1.0;;0;0;0;0
+2024/25;2025-02-15;21;SCCM;Extérieur;M. Raihi;Tit.;77;1.0;1.0;;0;0;0;1
 2024/25;2025-02-15;21;SCCM;Extérieur;M. Moubarik;Tit.;90;;;;0;0;0;0
 2024/25;2025-02-15;21;SCCM;Extérieur;S. Bouhra;Tit.;61;;;;0;0;0;0
 2024/25;2025-02-15;21;SCCM;Extérieur;I. El-Moutaraji;Tit.;90;;;;0;0;0;0
@@ -5178,7 +5178,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-04-12;26;RCA;Domicile;J. Harkass;Tit.;90;;;;0;0;0;0
 2024/25;2025-04-12;26;RCA;Domicile;A. Boutouil;Tit.;90;;;;0;0;0;0
 2024/25;2025-04-12;26;RCA;Domicile;A. Bouchta;Tit.;90;;1.0;;0;0;0;0
-2024/25;2025-04-12;26;RCA;Domicile;M. Raihi;Tit.;61;1.0;;;0;0;0;0
+2024/25;2025-04-12;26;RCA;Domicile;M. Raihi;Tit.;61;1.0;;;0;0;1;0
 2024/25;2025-04-12;26;RCA;Domicile;I. El-Moutaraji;Tit.;80;;;;0;0;0;0
 2024/25;2025-04-12;26;RCA;Domicile;F. Moufi;Tit.;90;;1.0;;0;0;0;0
 2024/25;2025-04-12;26;RCA;Domicile;M. Moubarik;Tit.;90;;;;0;0;0;0
@@ -5243,7 +5243,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2024/25;2025-05-11;30;RCAZ;Domicile;A. Bouchta;Tit.;90;;;;0;0;0;0
 2024/25;2025-05-11;30;RCAZ;Domicile;M. Moubarik;Tit.;90;;;;0;0;0;0
 2024/25;2025-05-11;30;RCAZ;Domicile;O. Zemraoui;Tit.;37;;;;0;0;0;0
-2024/25;2025-05-11;30;RCAZ;Domicile;M. Raihi;Tit.;81;1.0;;;0;0;0;0
+2024/25;2025-05-11;30;RCAZ;Domicile;M. Raihi;Tit.;81;1.0;;;0;0;1;0
 2024/25;2025-05-11;30;RCAZ;Domicile;C. Mailoula;Tit.;90;1.0;;;0;0;0;0
 2024/25;2025-05-11;30;RCAZ;Domicile;T. Lorch;Tit.;81;;;;0;0;0;0
 2024/25;2025-05-11;30;RCAZ;Domicile;S. Oubeng;Tit.;68;;;;0;0;0;0
@@ -5366,7 +5366,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2025-11-09;8;OCS;Extérieur;G. Ferreira;Tit.;90;;;;0;0;0;0
 2025/26;2025-11-09;8;OCS;Extérieur;T. Lorch;Tit.;66;1.0;;;0;0;0;0
 2025/26;2025-11-09;8;OCS;Extérieur;A. Lamirat;Tit.;45;;;;0;0;0;0
-2025/26;2025-11-09;8;OCS;Extérieur;N. Amrabet;Tit.;69;1.0;;;0;0;0;0
+2025/26;2025-11-09;8;OCS;Extérieur;N. Amrabet;Tit.;69;1.0;;;0;0;1;0
 2025/26;2025-11-09;8;OCS;Extérieur;S. Aziz Ki;Tit.;69;;;;0;0;0;0
 2025/26;2025-11-09;8;OCS;Extérieur;J. Bakasu;Tit.;90;;1.0;;0;0;0;0
 2025/26;2025-11-09;8;OCS;Extérieur;H. Hannouri;Tit.;89;;;;0;0;0;0
@@ -5398,7 +5398,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2026-03-01;14;RSB;Domicile;A. Bouchta;Tit.;77;;;;0;0;0;0
 2025/26;2026-03-01;14;RSB;Domicile;J. Bakasu;Tit.;90;;1.0;;0;0;0;0
 2025/26;2026-03-01;14;RSB;Domicile;R. Vaca;Tit.;90;;;;0;0;0;0
-2025/26;2026-03-01;14;RSB;Domicile;H. Ziyech;Tit.;90;1.0;;;0;0;0;0
+2025/26;2026-03-01;14;RSB;Domicile;H. Ziyech;Tit.;90;1.0;;;0;0;1;0
 2025/26;2026-03-01;14;RSB;Domicile;W. Sabbar;Tit.;90;;;;0;0;0;0
 2025/26;2026-03-01;14;RSB;Domicile;W. Ben Idder;Tit.;66;;;;0;0;0;0
 2025/26;2026-03-01;14;RSB;Domicile;N. Amrabet;Tit.;89;;;;0;0;0;0
@@ -5563,7 +5563,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2026-05-06;19;CODM;Domicile;G. Ferreira;Tit.;10;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-06;19;CODM;Domicile;N. Byar;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-06;19;CODM;Domicile;M. Raihi;Tit.;73;0.0;0.0;0.0;0;0;0;0
-2025/26;2026-05-06;19;CODM;Domicile;H. Ziyech;Tit.;60;2.0;0.0;0.0;0;0;0;0
+2025/26;2026-05-06;19;CODM;Domicile;H. Ziyech;Tit.;60;2.0;0.0;0.0;0;0;1;0
 2025/26;2026-05-06;19;CODM;Domicile;R. Vaca;Tit.;60;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-06;19;CODM;Domicile;J. Bakasu;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-06;19;CODM;Domicile;H. Hannouri;Tit.;73;0.0;0.0;0.0;0;0;0;0
@@ -5688,7 +5688,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;S. Msuva;Tit.;46;;;;0;0;0;0
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;W. El Karti;Tit.;46;;;;0;0;0;0
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;M. Ellafi;Tit.;89;;;;0;0;0;0
-2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;A. El Kaabi;Tit.;90;1.0;;;0;0;0;1
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;C.I. Comara;Remp.;1;;;;0;0;0;0
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;S. Saidi;Remp.;22;;;;0;0;0;0
 2020/21;2021-02-23;Phase de poules;Petro Luanda;Extérieur;A. El Hassouni;Remp.;44;;;;0;0;0;0
@@ -5699,7 +5699,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;A. Dari;Tit.;78;;;;0;0;0;0
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;A. Aboulfath;Tit.;90;;;;0;0;0;0
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;Y. Attiatallah;Tit.;88;;1.0;;0;0;0;0
-2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;S. Saidi;Tit.;68;;;;0;0;0;0
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;M. Ounajem;Tit.;68;1.0;;;0;0;0;0
 2020/21;2021-02-28;Phase de poules;Kaizer Chiefs;Domicile;W. El Karti;Tit.;90;;;;0;0;0;0
@@ -5777,7 +5777,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;A. Dari;Tit.;90;;1.0;;0;0;0;0
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;W. El Karti;Tit.;90;;;;0;0;0;0
-2020/21;2021-05-14;Quart-finale;MCA;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2020/21;2021-05-14;Quart-finale;MCA;Extérieur;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;A. El Hassouni;Tit.;87;;;;0;0;0;0
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;M. Ellafi;Tit.;60;;;;0;0;0;0
 2020/21;2021-05-14;Quart-finale;MCA;Extérieur;A. El Kaabi;Tit.;90;;;;0;0;0;0
@@ -5849,7 +5849,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;A. Haimoud;Remp.;37;;;;0;0;0;0
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;A. Dari;Tit.;90;1.0;;;0;0;0;0
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;A. R. Tagnaouti;Tit.;90;;;;0;0;0;0
-2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;0;0
+2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;Y. Jabrane;Tit.;90;1.0;;;0;0;1;0
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;A. Serrhat;Tit.;90;1.0;;;0;0;0;0
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;A. El Hassouni;Tit.;64;1.0;;;0;0;0;0
 2021/22;2021-10-24;Deuxième tour;Herats of Oak;Domicile;B. Aouk;Remp.;26;;;;0;0;0;0
@@ -5862,7 +5862,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;C.I. Comara;Tit.;90;;;;0;0;0;0
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;Y. Attiatallah;Tit.;90;;;;0;0;0;0
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;A. El Hassouni;Tit.;82;;;;0;0;0;0
-2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;A. Haimoud;Tit.;76;;;;0;0;0;0
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;R. Jaadi;Tit.;82;;;;0;0;0;0
 2021/22;2022-02-11;Phase de poules;Sagrada Esperança;Domicile;G. Mbenza;Tit.;76;1.0;;;0;0;0;0
@@ -5908,7 +5908,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;A. Dari;Tit.;90;;;;0;0;0;0
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;A. El Amloud;Tit.;90;;;;0;0;0;0
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;J. Daoudi;Tit.;89;;1.0;;0;0;0;0
-2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;0;0
+2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;;0;0;1;0
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;R. Jaadi;Tit.;90;;;;0;0;0;0
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;A. El Hassouni;Tit.;84;;1.0;;0;0;0;0
 2021/22;2022-03-11;Phase de poules;Zamalek;Extérieur;Z. El-Moutaraji;Tit.;63;;;;0;0;0;0
@@ -6048,7 +6048,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;J. Daoudi;Tit.;12;;;;0;0;0;0
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;M. Ounajem;Tit.;90;;;;0;0;0;0
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;Y. Attiatallah;Tit.;90;;;;0;0;0;0
-2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;Y. Jabrane;Tit.;90;2.0;;;0;0;0;0
+2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;Y. Jabrane;Tit.;90;2.0;;;0;0;2;0
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;A. Farhane;Remp.;28;;;;0;0;0;0
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;H. Ahaddad;Remp.;28;1.0;;;0;0;0;0
 2022/23;2022-10-16;Deuxième tour;Rivers United;Domicile;H. Boussefiane;Remp.;28;;;;0;0;0;0
@@ -6075,7 +6075,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023/24;2023-11-28;10;FAR;Extérieur;Z. Draoui;Tit.;88;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-11-28;10;FAR;Extérieur;A. El Amloud;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-11-28;10;FAR;Extérieur;S. Ahnache;Tit.;45;0.0;0.0;0.0;0;0;0;0
-2023/24;2023-11-28;10;FAR;Extérieur;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2023/24;2023-11-28;10;FAR;Extérieur;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2023/24;2023-11-28;10;FAR;Extérieur;M. Lahtimi;Tit.;69;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-11-28;10;FAR;Extérieur;H. El Houni;Tit.;80;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-11-28;10;FAR;Extérieur;B. Sambo;Tit.;69;0.0;0.0;0.0;0;0;0;0
@@ -6185,7 +6185,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023/24;2024-01-07;15;MAT;Extérieur;S. Bouhra;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-01-07;15;MAT;Extérieur;Z. Draoui;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-01-07;15;MAT;Extérieur;A. Haimoud;Tit.;90;0.0;1.0;0.0;0;0;0;0
-2023/24;2024-01-07;15;MAT;Extérieur;Y. Jabrane;Tit.;90;0.0;0.0;0.0;0;0;0;0
+2023/24;2024-01-07;15;MAT;Extérieur;Y. Jabrane;Tit.;90;0.0;0.0;0.0;0;0;0;1
 2023/24;2024-01-07;15;MAT;Extérieur;B. Sambo;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-01-07;15;MAT;Extérieur;M. Ounajem;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-01-07;15;MAT;Extérieur;C. Bahri;Remp.;20;0.0;0.0;0.0;0;0;0;0
@@ -6206,7 +6206,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023/24;2024-01-11;12;MAS;Domicile;H. Ait Brayem;Remp.;80;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-01-11;12;MAS;Domicile;S. Bouhra;Remp.;6;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-07;16;FUS;Extérieur;Y. Moutie;Tit.;90;0.0;1.0;0.0;0;0;0;0
-2023/24;2024-02-07;16;FUS;Extérieur;B. Gadarine;Tit.;90;1.0;1.0;0.0;0;0;0;0
+2023/24;2024-02-07;16;FUS;Extérieur;B. Gadarine;Tit.;90;1.0;1.0;0.0;0;0;1;0
 2023/24;2024-02-07;16;FUS;Extérieur;A. Farhane;Tit.;48;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-07;16;FUS;Extérieur;J. Harkass;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-07;16;FUS;Extérieur;A. Serrhat;Tit.;87;0.0;0.0;0.0;0;0;0;0
@@ -6239,7 +6239,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023/24;2024-02-11;17;SCCM;Domicile;I. Chetti;Tit.;73;0.0;1.0;0.0;0;0;0;0
 2023/24;2024-02-11;17;SCCM;Domicile;A. Aboulfath;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-11;17;SCCM;Domicile;J. Harkass;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2023/24;2024-02-11;17;SCCM;Domicile;A. El Amloud;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2023/24;2024-02-11;17;SCCM;Domicile;A. El Amloud;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2023/24;2024-02-11;17;SCCM;Domicile;Y. Jabrane;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-11;17;SCCM;Domicile;A. Haimoud;Tit.;67;0.0;0.0;0.0;0;0;0;0
 2023/24;2024-02-11;17;SCCM;Domicile;M. Lahtimi;Tit.;84;0.0;0.0;0.0;0;0;0;0
@@ -6436,7 +6436,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2011;2011-07-30;Phase de poules;MCA;Domicile;H. El Amrani;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2011;2011-07-30;Phase de poules;MCA;Domicile;M. Berrabah;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2011;2011-07-30;Phase de poules;MCA;Domicile;S. Fettah;Tit.;90;0.0;1.0;0.0;0;0;0;0
-2011;2011-07-30;Phase de poules;MCA;Domicile;A. Ajeddou;Tit.;86;1.0;0.0;0.0;0;0;0;0
+2011;2011-07-30;Phase de poules;MCA;Domicile;A. Ajeddou;Tit.;86;1.0;0.0;0.0;0;0;1;0
 2011;2011-07-30;Phase de poules;MCA;Domicile;Y. Lakhal;Tit.;65;0.0;1.0;0.0;0;0;0;0
 2011;2011-07-30;Phase de poules;MCA;Domicile;M. Iajour;Tit.;82;0.0;0.0;0.0;0;0;0;0
 2011;2011-07-30;Phase de poules;MCA;Domicile;F. Ondama;Tit.;90;1.0;0.0;0.0;0;0;0;0
@@ -6693,7 +6693,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;S. Saidi;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;W. El Karti;Tit.;58;0.0;0.0;0.0;0;0;0;0
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;I. Haddad;Tit.;36;2.0;0.0;0.0;0;0;0;0
-2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;R. El Hajhouj;Tit.;90;2.0;0.0;0.0;0;0;0;0
+2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;R. El Hajhouj;Tit.;90;2.0;0.0;0.0;0;0;2;0
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;I. Keita;Tit.;52;0.0;0.0;0.0;0;0;0;0
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;M. Ounajem;Remp.;54;0.0;0.0;0.0;0;0;0;0
 2016;2016-03-12;Deuxième tour;CNaPS Sport - Madagascar;Domicile;F. Ondama;Remp.;38;1.0;0.0;0.0;0;0;0;0
@@ -6706,7 +6706,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;A. Asbahi;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;S. Saidi;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;W. El Karti;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;R. El Hajhouj;Tit.;75;1.0;1.0;0.0;0;0;0;0
+2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;R. El Hajhouj;Tit.;75;1.0;1.0;0.0;0;0;1;0
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;I. Haddad;Tit.;60;0.0;0.0;0.0;0;0;0;0
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;I. Keita;Tit.;69;0.0;0.0;0.0;0;0;0;0
 2016;2016-04-09;Seixième de finale;TP-Mazembe;Domicile;M. Ounajem;Remp.;30;0.0;0.0;0.0;0;0;0;0
@@ -7095,7 +7095,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;B. Nekkach;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;I. Haddad;Tit.;62;0.0;0.0;0.0;0;0;0;0
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;W. El Karti;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;M. Ounajem;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;M. Ounajem;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;M. Babatunde;Tit.;79;0.0;0.0;0.0;0;0;0;0
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;Z. El-Moutaraji;Remp.;28;0.0;0.0;0.0;0;0;0;0
 2018/19;2018-12-22;Deuxième tour;JSC Jaraaf de Dakar - Sénégal;Extérieur;A. Asbahi;Remp.;11;0.0;0.0;0.0;0;0;0;0
@@ -7144,13 +7144,13 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;A. R. Tagnaouti;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;B. Gadarine;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;A. Dari;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;M. Nahiri;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;M. Nahiri;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;A. Noussair;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;B. Nekkach;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;Y. Jabrane;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;I. Haddad;Tit.;82;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;W. El Karti;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;M. Ounajem;Tit.;89;0.0;0.0;0.0;0;0;0;0
+2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;M. Ounajem;Tit.;89;0.0;0.0;0.0;0;0;0;1
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;M. Babatunde;Tit.;77;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;A. Tighazoui;Remp.;13;0.0;0.0;0.0;0;0;0;0
 2018/19;2019-02-02;Phase de poules;Lobi Stars - Nigeria;Extérieur;H. El Wasti;Remp.;8;0.0;0.0;0.0;0;0;0;0
@@ -7292,7 +7292,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2019-09-15;Deuxième tour;FC Naoudhibou - Mauritanie;Extérieur;A. Asbahi;Remp.;24;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-09-15;Deuxième tour;FC Naoudhibou - Mauritanie;Extérieur;A. Tighazoui;Remp.;12;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;A. R. Tagnaouti;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;M. Nahiri;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;M. Nahiri;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;C.I. Comara;Tit.;48;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;A. Dari;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-09-29;Deuxième tour;FC Naoudhibou - Mauritanie;Domicile;A. Noussair;Tit.;90;0.0;0.0;0.0;0;0;0;0
@@ -7343,14 +7343,14 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;I. Haddad;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;W. El Karti;Tit.;64;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;B. Aouk;Tit.;74;0.0;0.0;0.0;0;0;0;0
-2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;A. El Kaabi;Tit.;89;3.0;0.0;0.0;0;0;0;0
+2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;A. El Kaabi;Tit.;89;3.0;0.0;0.0;0;0;1;0
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;A. El Hassouni;Remp.;26;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;Z. El-Moutaraji;Remp.;16;0.0;0.0;0.0;0;0;0;0
 2019/20;2019-12-28;Phase de poules;Petro Luanda;Domicile;A. Tighazoui;Remp.;1;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;A. R. Tagnaouti;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;B. Gadarine;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;H. Asrir;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;A. El Amloud;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;B. Nekkach;Tit.;45;0.0;1.0;0.0;0;0;0;0
 2019/20;2020-01-11;Phase de poules;Petro Luanda;Extérieur;W. El Karti;Tit.;90;0.0;0.0;0.0;0;0;0;0
@@ -7422,7 +7422,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;Y. Jabrane;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;I. Najm Eddine;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;Y. Attiatallah;Tit.;50;0.0;1.0;0.0;0;0;0;0
-2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;B. Aouk;Tit.;77;0.0;0.0;0.0;0;0;0;0
+2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;B. Aouk;Tit.;77;0.0;0.0;0.0;0;0;0;1
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;B. Nekkach;Tit.;63;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;A. El Hassouni;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2019/20;2020-10-17;Demi-finale;Al Ahly;Domicile;I. Haddad;Tit.;90;0.0;0.0;0.0;0;0;0;0
@@ -7469,7 +7469,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;A. Aboulfath;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;A. Farhane;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;Y. Attiatallah;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;Y. Jabrane;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;M. Ounajem;Tit.;83;0.0;0.0;0.0;0;0;0;0
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;A. El Hassouni;Tit.;74;0.0;1.0;0.0;0;0;0;0
 2022/23;2023-02-24;Phase de poules;Petro Luanda;Domicile;A. Haimoud;Tit.;83;0.0;1.0;0.0;0;0;0;0
@@ -7634,7 +7634,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;A. Aboulfath;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;J. Harkass;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;A. El Amloud;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2023;2023-10-22;Quart-finale;Enyimba;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;0.0;0;0;0;0
+2023;2023-10-22;Quart-finale;Enyimba;Extérieur;Y. Jabrane;Tit.;90;1.0;1.0;0.0;0;0;1;0
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;Z. Draoui;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;H. Boussefiane;Tit.;75;0.0;1.0;0.0;0;0;0;0
 2023;2023-10-22;Quart-finale;Enyimba;Extérieur;H. El Houni;Tit.;82;0.0;0.0;0.0;0;0;0;0
@@ -7727,7 +7727,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;A. Noussair;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;S. Saidi;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;B. Nekkach;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2018;2018-02-24;Finale;TP-Mazembe;Neutre;W. El Karti;Tit.;70;0.0;0.0;0.0;0;0;0;0
+2018;2018-02-24;Finale;TP-Mazembe;Neutre;W. El Karti;Tit.;70;0.0;0.0;0.0;0;0;0;1
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;I. Haddad;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;A. Tighazoui;Tit.;89;1.0;0.0;0.0;0;0;0;0
 2018;2018-02-24;Finale;TP-Mazembe;Neutre;Tchikatara C.;Tit.;63;0.0;0.0;0.0;0;0;0;0
@@ -7801,7 +7801,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;J. Harkass;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;Y. Attiatallah;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;Z. Draoui;Tit.;90;1.0;0.0;0.0;0;0;0;0
-2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;Y. Jabrane;Tit.;90;0.0;1.0;0.0;0;0;0;0
+2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;Y. Jabrane;Tit.;90;0.0;1.0;0.0;0;0;0;1
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;H. El Houni;Tit.;28;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;M. Lahtimi;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2023/24;2023-12-09;Phase de poules;Simba - Tanzanie;Domicile;B. Sambo;Tit.;64;0.0;0.0;0.0;0;0;0;0
@@ -7907,7 +7907,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2026-05-23;21;HUSA;Domicile;N. Byar;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2025/26;2026-05-23;21;HUSA;Domicile;J. Bakasu;Tit.;78;0.0;1.0;0.0;0;0;0;0
 2025/26;2026-05-23;21;HUSA;Domicile;A. Lamirat;Tit.;90;0.0;0.0;0.0;0;0;0;0
-2025/26;2026-05-23;21;HUSA;Domicile;H. Ziyech;Tit.;83;3.0;0.0;0.0;0;0;0;0
+2025/26;2026-05-23;21;HUSA;Domicile;H. Ziyech;Tit.;83;3.0;0.0;0.0;0;0;2;0
 2025/26;2026-05-23;21;HUSA;Domicile;H. El Wasti;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-23;21;HUSA;Domicile;M. Raihi;Tit.;45;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-05-23;21;HUSA;Domicile;W. Nassi;Remp.;45;0.0;0.0;0.0;0;0;0;0
@@ -7952,7 +7952,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2026-06-14;24;FAR;Extérieur;A. Lamirat;Tit.;46;0.0;1.0;0.0;0;0;0;0
 2025/26;2026-06-14;24;FAR;Extérieur;J. Bakasu;Tit.;80;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-06-14;24;FAR;Extérieur;W. Nassi;Tit.;59;0.0;0.0;0.0;0;0;0;0
-2025/26;2026-06-14;24;FAR;Extérieur;H. Ziyech;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2025/26;2026-06-14;24;FAR;Extérieur;H. Ziyech;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2025/26;2026-06-14;24;FAR;Extérieur;H. Hannouri;Tit.;90;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-06-14;24;FAR;Extérieur;W. Sabbar;Remp.;44;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-06-14;24;FAR;Extérieur;N. Amrabet;Remp.;31;0.0;0.0;0.0;0;0;0;0
@@ -8026,7 +8026,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;W. El Karti;Tit.;90;0.0;1.0;0.0;0;0;0;0
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;M. Aoulad;Tit.;76;0.0;0.0;0.0;0;0;0;0
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;I. El Haddad;Tit.;87;1.0;0.0;0.0;0;0;0;0
-2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;R. Hajhouj;Tit.;90;1.0;0.0;0.0;0;0;0;0
+2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;R. Hajhouj;Tit.;90;1.0;0.0;0.0;0;0;1;0
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;A. Khadrouf;Tit.;58;0.0;0.0;0.0;0;0;0;0
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;S. Saidi;Remp.;32;0.0;0.0;0.0;0;0;0;0
 2017;2017-12-12;5e place;Urawa Red Diamonds - Japon;Neutre;A. Tighazoui;Remp.;14;0.0;0.0;0.0;0;0;0;0
@@ -8135,7 +8135,7 @@ saison;dateMatch;Journee;adversaire;lieu;Joueur;Titulaire;Minutes;Buts;CartonJau
 2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;W. Nassi;Tit.;76;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;W. Ben Yedder;Tit.;84;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;T. Lorch;Remp.;33;0.0;0.0;0.0;0;0;0;0
-2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;H. Hannouri;Remp.;33;1.0;0.0;0.0;0;0;0;0
+2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;H. Hannouri;Remp.;33;1.0;0.0;0.0;0;0;1;0
 2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;M. Paniagua;Remp.;14;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-02-01;Groupe B;AS Maniema Union - RD Congo;Extérieur;M. Raihi;Remp.;6;0.0;0.0;0.0;0;0;0;0
 2025/26;2026-02-08;Groupe B;Nairobi United - Kenya;Extérieur;M. Benabid;Tit.;90;0.0;0.0;0.0;0;0;0;0

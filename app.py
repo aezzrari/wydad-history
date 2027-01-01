@@ -788,6 +788,27 @@ def matchs():
     matches = df.to_dict(orient="records")
     return render_template("matchs.html", matches=matches)
 
+@app.route('/penalties')
+def penalty_sources():
+    with open(os.path.join(app.root_path, 'data', 'penalty_evidence.json'), encoding='utf-8') as source_file:
+        evidence = json.load(source_file)
+    with open(os.path.join(app.root_path, 'data', 'penalty_audit.json'), encoding='utf-8') as audit_file:
+        audit = json.load(audit_file)
+    events = []
+    for event in evidence['events']:
+        event = dict(event)
+        event['match_key'] = '_'.join(str(event[field]).strip().replace('/', '-') for field in ['saison', 'dateMatch', 'Journee', 'adversaire'])
+        event['equipe'] = canonical_club_name(event['adversaire'])
+        events.append(event)
+    return render_template(
+        'penalties.html', events=sorted(events, key=lambda e: e['dateMatch'], reverse=True),
+        updated=evidence['updated'], match_count=len(audit),
+        documented_count=sum(row['statut'] == 'evenements_documentes_non_exhaustif' for row in audit),
+        scored=sum(event['Penalty_Marque'] for event in events),
+        missed=sum(event['Penalty_Rate'] for event in events)
+    )
+
+
 @app.route('/stats')
 def stats():
     df = pd.read_csv("data/Test_import.csv", encoding="utf-8", sep=";").fillna("")

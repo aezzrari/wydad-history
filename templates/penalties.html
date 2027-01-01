@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Pénalties : sources et vérification - WAC History{% endblock %}
+{% block content %}
+<main style="max-width: 1200px; margin: auto; padding: 24px;">
+    <a href="{{ url_for('players') }}">← Statistiques joueurs</a>
+    <h1>Pénalties recensés</h1>
+    <p><strong>Vérification historique partielle</strong> — mise à jour : {{ updated }}.</p>
+    <p>{{ scored }} pénalties marqués et {{ missed }} ratés documentés sur {{ documented_count }} matchs,
+       parmi {{ match_count }} matchs disposant d’une formation.</p>
+    <p>Ces chiffres ne constituent pas un total historique exhaustif. Les sources peuvent omettre des événements,
+       notamment les pénalties ratés. Un zéro dans les statistiques signifie « aucun pénalty recensé ».
+       Les séances de tirs au but restent séparées ; les pénalties marqués pendant le match sont déjà inclus dans les buts.</p>
+    <div style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left;">
+            <thead><tr><th>Date</th><th>Saison</th><th>Adversaire</th><th>Joueur</th><th>Marqués</th><th>Ratés</th><th>Source</th></tr></thead>
+            <tbody>
+            {% for event in events %}
+                <tr style="border-bottom: 1px solid #ddd;">
+                    <td style="padding: 10px 4px;"><a href="{{ url_for('formation', match_key=event.match_key) }}">{{ event.dateMatch }}</a></td>
+                    <td>{{ event.saison }}</td><td>{{ event.equipe }}</td><td>{{ event.Joueur }}</td>
+                    <td>{{ event.Penalty_Marque }}</td><td>{{ event.Penalty_Rate }}</td>
+                    <td><a href="{{ event.source }}" target="_blank" rel="noopener noreferrer">Consulter</a></td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</main>
+{% endblock %}

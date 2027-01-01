@@ -198,6 +198,11 @@
 <div class="players-container">
     <h1 class="page-title">JOUEURS</h1>
     <p class="page-subtitle">Performances individuelles et statistiques par joueur</p>
+    <p class="page-subtitle" id="penalty-coverage-note">
+        Pénalties : relevé historique partiel. Les chiffres indiquent les pénalties recensés,
+        hors séances de tirs au but ; 0 ne garantit pas l’absence de pénalty.
+        <a href="{{ url_for('penalty_sources') }}">Sources et état de vérification</a>
+    </p>
 
     <!-- Filters -->
     <div class="glass-card filters-grid">

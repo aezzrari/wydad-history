@@ -1,0 +1,4690 @@
+[
+  {
+    "saison": "2002",
+    "dateMatch": "2003-02-07",
+    "Journee": "Finale",
+    "adversaire": "Zamalek",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-01-30",
+    "Journee": "Tour préliminaire",
+    "adversaire": "Aduana Stars - Ghana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-02-27",
+    "Journee": "Tour préliminaire",
+    "adversaire": "Aduana Stars - Ghana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-03-20",
+    "Journee": "Deuxième tour",
+    "adversaire": "Kano Pillars - Nigera",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-04-04",
+    "Journee": "Deuxième tour",
+    "adversaire": "Kano Pillars - Nigera",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-04-23",
+    "Journee": "Huitièmes",
+    "adversaire": "TP-Mazembe",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-05-08",
+    "Journee": "Huitièmes",
+    "adversaire": "TP-Mazembe",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-05-28",
+    "Journee": "Barrage",
+    "adversaire": "Simba - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-07-17",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-07-30",
+    "Journee": "Phase de poules",
+    "adversaire": "MCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-08-15",
+    "Journee": "Phase de poules",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-08-27",
+    "Journee": "Phase de poules",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-09-11",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-09-16",
+    "Journee": "Phase de poules",
+    "adversaire": "MCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-10-01",
+    "Journee": "Demi-finale",
+    "adversaire": "Enyimba",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-10-16",
+    "Journee": "Demi-finale",
+    "adversaire": "Enyimba",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-11-06",
+    "Journee": "Finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2011",
+    "dateMatch": "2011-11-12",
+    "Journee": "Finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-09-19",
+    "Journee": "1",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-09-23",
+    "Journee": "2",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-09-30",
+    "Journee": "3",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-10-25",
+    "Journee": "4",
+    "adversaire": "CODM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-11-01",
+    "Journee": "6",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-11-10",
+    "Journee": "7",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-11-17",
+    "Journee": "5",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-11-21",
+    "Journee": "8",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-11-25",
+    "Journee": "9",
+    "adversaire": "RBM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-12-02",
+    "Journee": "10",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-12-09",
+    "Journee": "11",
+    "adversaire": "WAF",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-12-16",
+    "Journee": "12",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-12-22",
+    "Journee": "13",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2012-12-29",
+    "Journee": "14",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-01-06",
+    "Journee": "15",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-02-11",
+    "Journee": "16",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-02-17",
+    "Journee": "17",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-02-23",
+    "Journee": "18",
+    "adversaire": "CODM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-03-03",
+    "Journee": "19",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-03-10",
+    "Journee": "20",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-03-28",
+    "Journee": "21",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-04-01",
+    "Journee": "22",
+    "adversaire": "FUS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-04-12",
+    "Journee": "24",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-04-15",
+    "Journee": "23",
+    "adversaire": "RBM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-04-28",
+    "Journee": "26",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-05-08",
+    "Journee": "25",
+    "adversaire": "WAF",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-05-13",
+    "Journee": "27",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-05-18",
+    "Journee": "28",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-05-24",
+    "Journee": "29",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2012/13",
+    "dateMatch": "2013-05-29",
+    "Journee": "30",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-08-26",
+    "Journee": "1",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-09-01",
+    "Journee": "2",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-09-21",
+    "Journee": "3",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-09-29",
+    "Journee": "4",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-10-23",
+    "Journee": "5",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-10-27",
+    "Journee": "6",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-11-02",
+    "Journee": "7",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-11-09",
+    "Journee": "8",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-11-17",
+    "Journee": "9",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-11-24",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-11-29",
+    "Journee": "11",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-12-08",
+    "Journee": "12",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-12-15",
+    "Journee": "13",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-12-23",
+    "Journee": "14",
+    "adversaire": "WAF",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2013-12-29",
+    "Journee": "15",
+    "adversaire": "ASS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-02-09",
+    "Journee": "16",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-02-15",
+    "Journee": "17",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-02-22",
+    "Journee": "18",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-03-02",
+    "Journee": "19",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-03-14",
+    "Journee": "21",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-03-22",
+    "Journee": "22",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-03-30",
+    "Journee": "23",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-04-06",
+    "Journee": "24",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-04-12",
+    "Journee": "25",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-04-19",
+    "Journee": "26",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-04-23",
+    "Journee": "20",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-04-27",
+    "Journee": "27",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-05-03",
+    "Journee": "28",
+    "adversaire": "WAF",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-05-18",
+    "Journee": "29",
+    "adversaire": "ASS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2013/14",
+    "dateMatch": "2014-05-26",
+    "Journee": "30",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-08-22",
+    "Journee": "1",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-09-14",
+    "Journee": "2",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-09-21",
+    "Journee": "3",
+    "adversaire": "IZK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-09-28",
+    "Journee": "4",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-10-18",
+    "Journee": "5",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-10-25",
+    "Journee": "6",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-11-02",
+    "Journee": "7",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-11-07",
+    "Journee": "8",
+    "adversaire": "CAK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-11-22",
+    "Journee": "9",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-11-30",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-12-07",
+    "Journee": "11",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-12-14",
+    "Journee": "12",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-12-21",
+    "Journee": "13",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2014-12-27",
+    "Journee": "14",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-01-04",
+    "Journee": "15",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-01-25",
+    "Journee": "16",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-02-01",
+    "Journee": "17",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-02-08",
+    "Journee": "18",
+    "adversaire": "IZK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-02-15",
+    "Journee": "19",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-02-20",
+    "Journee": "20",
+    "adversaire": "KACM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-02-28",
+    "Journee": "21",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-03-07",
+    "Journee": "22",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-03-14",
+    "Journee": "23",
+    "adversaire": "CAK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-04-11",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-04-15",
+    "Journee": "24",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-04-18",
+    "Journee": "26",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-04-26",
+    "Journee": "27",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-05-09",
+    "Journee": "28",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-05-16",
+    "Journee": "29",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2014/15",
+    "dateMatch": "2015-05-24",
+    "Journee": "30",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-09-06",
+    "Journee": "1",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-09-13",
+    "Journee": "2",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-10-04",
+    "Journee": "3",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-10-11",
+    "Journee": "4",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-11-01",
+    "Journee": "5",
+    "adversaire": "KAC",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-11-08",
+    "Journee": "6",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-11-21",
+    "Journee": "8",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-11-25",
+    "Journee": "7",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-11-29",
+    "Journee": "9",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-12-05",
+    "Journee": "10",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-12-12",
+    "Journee": "11",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-12-20",
+    "Journee": "12",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2015-12-27",
+    "Journee": "13",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-01-02",
+    "Journee": "14",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-01-06",
+    "Journee": "15",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-02-17",
+    "Journee": "16",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-02-21",
+    "Journee": "17",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-03-01",
+    "Journee": "18",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-03-26",
+    "Journee": "20",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-03-30",
+    "Journee": "21",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-04-03",
+    "Journee": "22",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-04-13",
+    "Journee": "23",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-04-27",
+    "Journee": "25",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-01",
+    "Journee": "26",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-04",
+    "Journee": "19",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-08",
+    "Journee": "27",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-14",
+    "Journee": "24",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-22",
+    "Journee": "28",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-05-29",
+    "Journee": "29",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2015/16",
+    "dateMatch": "2016-06-04",
+    "Journee": "30",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-02-14",
+    "Journee": "Premier tour",
+    "adversaire": "AS Douanes Niamey - Niger",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-03-06",
+    "Journee": "Premier tour",
+    "adversaire": "AS Douanes Niamey - Niger",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-03-12",
+    "Journee": "Deuxième tour",
+    "adversaire": "CNaPS Sport - Madagascar",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-03-19",
+    "Journee": "Deuxième tour",
+    "adversaire": "CNaPS Sport - Madagascar",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-04-09",
+    "Journee": "Seixième de finale",
+    "adversaire": "TP-Mazembe",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-04-16",
+    "Journee": "Seixième de finale",
+    "adversaire": "TP-Mazembe",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-06-18",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-06-30",
+    "Journee": "Phase de poules",
+    "adversaire": "Zesco United - Zambie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-07-16",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-07-27",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-08-14",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-08-24",
+    "Journee": "Phase de poules",
+    "adversaire": "Zesco United - Zambie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-09-16",
+    "Journee": "Demi-finale",
+    "adversaire": "Zamalek",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016",
+    "dateMatch": "2016-09-24",
+    "Journee": "Demi-finale",
+    "adversaire": "Zamalek",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-10-01",
+    "Journee": "1",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-10-15",
+    "Journee": "5",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-10-20",
+    "Journee": "2",
+    "adversaire": "CAK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-10-23",
+    "Journee": "6",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-10-28",
+    "Journee": "7",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-11-01",
+    "Journee": "3",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-11-05",
+    "Journee": "8",
+    "adversaire": "KAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-11-19",
+    "Journee": "9",
+    "adversaire": "JSKT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-11-27",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-03",
+    "Journee": "11",
+    "adversaire": "IRT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-07",
+    "Journee": "4",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-11",
+    "Journee": "12",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-18",
+    "Journee": "13",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-24",
+    "Journee": "14",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2016-12-30",
+    "Journee": "15",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-02-05",
+    "Journee": "16",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-02-12",
+    "Journee": "17",
+    "adversaire": "CAK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-02-18",
+    "Journee": "18",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-02-25",
+    "Journee": "19",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-03-03",
+    "Journee": "20",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-03",
+    "Journee": "21",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-08",
+    "Journee": "23",
+    "adversaire": "KAC",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-12",
+    "Journee": "22",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-16",
+    "Journee": "24",
+    "adversaire": "JSKT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-23",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-04-30",
+    "Journee": "26",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-05-07",
+    "Journee": "27",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-05-17",
+    "Journee": "28",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-05-29",
+    "Journee": "29",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2016/17",
+    "dateMatch": "2017-06-13",
+    "Journee": "30",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-03-11",
+    "Journee": "Deuxième tour",
+    "adversaire": "Mounana - Gabon",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-03-18",
+    "Journee": "Deuxième tour",
+    "adversaire": "Mounana - Gabon",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-05-12",
+    "Journee": "Phase de poules",
+    "adversaire": "Coton Sport - Cameroun",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-05-24",
+    "Journee": "Phase de poules",
+    "adversaire": "Zanaco - Zambie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-06-04",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-06-21",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-07-01",
+    "Journee": "Phase de poules",
+    "adversaire": "Coton Sport - Cameroun",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-07-08",
+    "Journee": "Phase de poules",
+    "adversaire": "Zanaco - Zambie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-09-17",
+    "Journee": "Quart-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-09-23",
+    "Journee": "Quart-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-09-29",
+    "Journee": "Demi-finale",
+    "adversaire": "USMA - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-10-21",
+    "Journee": "Demi-finale",
+    "adversaire": "USMA - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-10-28",
+    "Journee": "Finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-11-04",
+    "Journee": "Finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-12-09",
+    "Journee": "Quart-finale",
+    "adversaire": "Pachuca - Mexique",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017",
+    "dateMatch": "2017-12-12",
+    "Journee": "5e place",
+    "adversaire": "Urawa Red Diamonds - Japon",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-09-10",
+    "Journee": "1",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-10",
+    "Journee": "2",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-15",
+    "Journee": "3",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-19",
+    "Journee": "8",
+    "adversaire": "RAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-22",
+    "Journee": "4",
+    "adversaire": "DHJ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-26",
+    "Journee": "9",
+    "adversaire": "OCK",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-11-29",
+    "Journee": "5",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-12-18",
+    "Journee": "12",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-12-21",
+    "Journee": "6",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-12-25",
+    "Journee": "13",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-12-28",
+    "Journee": "14",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2017-12-31",
+    "Journee": "15",
+    "adversaire": "CAK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-01-04",
+    "Journee": "7",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-01-08",
+    "Journee": "11",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-02-10",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-02-14",
+    "Journee": "16",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-02-18",
+    "Journee": "17",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-02-28",
+    "Journee": "18",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-03-04",
+    "Journee": "19",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-03-11",
+    "Journee": "20",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-03-29",
+    "Journee": "21",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-02",
+    "Journee": "23",
+    "adversaire": "RAC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-08",
+    "Journee": "24",
+    "adversaire": "OCK",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-14",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-21",
+    "Journee": "26",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-25",
+    "Journee": "22",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-04-29",
+    "Journee": "27",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-05-09",
+    "Journee": "28",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-05-12",
+    "Journee": "29",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2017/18",
+    "dateMatch": "2018-05-21",
+    "Journee": "30",
+    "adversaire": "CAK",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-02-24",
+    "Journee": "Finale",
+    "adversaire": "TP-Mazembe",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-03-07",
+    "Journee": "Deuxième tour",
+    "adversaire": "WilliamsVille AC - Côte d'Ivoire",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-03-17",
+    "Journee": "Deuxième tour",
+    "adversaire": "WilliamsVille AC - Côte d'Ivoire",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-05-05",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-05-15",
+    "Journee": "Phase de poules",
+    "adversaire": "AS Togo Port - Togo",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-07-17",
+    "Journee": "Phase de poules",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-07-28",
+    "Journee": "Phase de poules",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-08-17",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-08-28",
+    "Journee": "Phase de poules",
+    "adversaire": "AS Togo Port - Togo",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-09-14",
+    "Journee": "Quart-finale",
+    "adversaire": "ES Sétif - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018",
+    "dateMatch": "2018-09-21",
+    "Journee": "Quart-finale",
+    "adversaire": "ES Sétif - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "0009-01-11",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-09-07",
+    "Journee": "1",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-10-21",
+    "Journee": "5",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-11-11",
+    "Journee": "8",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-11-22",
+    "Journee": "2",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-11-26",
+    "Journee": "3",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-11-29",
+    "Journee": "4",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-02",
+    "Journee": "6",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-05",
+    "Journee": "7",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-09",
+    "Journee": "11",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-15",
+    "Journee": "Deuxième tour",
+    "adversaire": "JSC Jaraaf de Dakar - Sénégal",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-19",
+    "Journee": "12",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-22",
+    "Journee": "Deuxième tour",
+    "adversaire": "JSC Jaraaf de Dakar - Sénégal",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2018-12-26",
+    "Journee": "9",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-01-02",
+    "Journee": "13",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-01-06",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-01-19",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-01-24",
+    "Journee": "14",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-01-27",
+    "Journee": "15",
+    "adversaire": "KACM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-02",
+    "Journee": "Phase de poules",
+    "adversaire": "Lobi Stars - Nigeria",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-07",
+    "Journee": "16",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-12",
+    "Journee": "Phase de poules",
+    "adversaire": "Lobi Stars - Nigeria",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-17",
+    "Journee": "18",
+    "adversaire": "FUS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-20",
+    "Journee": "17",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-24",
+    "Journee": "19",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-02-28",
+    "Journee": "20",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-03-04",
+    "Journee": "21",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-03-09",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-03-16",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-03-28",
+    "Journee": "22",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-04",
+    "Journee": "23",
+    "adversaire": "CRA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-06",
+    "Journee": "Quart-finale",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-13",
+    "Journee": "Quart-finale",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-18",
+    "Journee": "24",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-22",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-04-26",
+    "Journee": "Demi-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-04",
+    "Journee": "Demi-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-10",
+    "Journee": "26",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-14",
+    "Journee": "28",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-18",
+    "Journee": "29",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-24",
+    "Journee": "Finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-05-31",
+    "Journee": "Finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-06-05",
+    "Journee": "27",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2018/19",
+    "dateMatch": "2019-06-09",
+    "Journee": "30",
+    "adversaire": "KACM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-09-15",
+    "Journee": "Deuxième tour",
+    "adversaire": "FC Naoudhibou - Mauritanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-09-29",
+    "Journee": "Deuxième tour",
+    "adversaire": "FC Naoudhibou - Mauritanie",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-10-06",
+    "Journee": "1",
+    "adversaire": "DHJ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-10-23",
+    "Journee": "4",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-10-27",
+    "Journee": "2",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-11-06",
+    "Journee": "3",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-11-10",
+    "Journee": "5",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-11-30",
+    "Journee": "Phase de poules",
+    "adversaire": "USMA - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-07",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-11",
+    "Journee": "6",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-15",
+    "Journee": "7",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-18",
+    "Journee": "8",
+    "adversaire": "RBM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-22",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2019-12-28",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-02",
+    "Journee": "11",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-05",
+    "Journee": "9",
+    "adversaire": "RCAZ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-11",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-16",
+    "Journee": "13",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-20",
+    "Journee": "12",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-01-24",
+    "Journee": "Phase de poules",
+    "adversaire": "USMA - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-01",
+    "Journee": "Phase de poules",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-06",
+    "Journee": "14",
+    "adversaire": "RCOZ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-10",
+    "Journee": "15",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-15",
+    "Journee": "16",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-22",
+    "Journee": "17",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-02-29",
+    "Journee": "Quart-finale",
+    "adversaire": "Etoile Sportive du Sahel - Tunisie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-03-07",
+    "Journee": "Quart-finale",
+    "adversaire": "Etoile Sportive du Sahel - Tunisie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-03-12",
+    "Journee": "18",
+    "adversaire": "IRT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-07-28",
+    "Journee": "19",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-08-06",
+    "Journee": "20",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-08-10",
+    "Journee": "21",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-09",
+    "Journee": "22",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-16",
+    "Journee": "23",
+    "adversaire": "RBM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-20",
+    "Journee": "24",
+    "adversaire": "RCAZ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-24",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-27",
+    "Journee": "26",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-09-30",
+    "Journee": "27",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-10-04",
+    "Journee": "28",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-10-07",
+    "Journee": "29",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-10-11",
+    "Journee": "30",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-10-17",
+    "Journee": "Demi-finale",
+    "adversaire": "Al Ahly",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2019/20",
+    "dateMatch": "2020-10-23",
+    "Journee": "Demi-finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-06",
+    "Journee": "1",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-09",
+    "Journee": "2",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-12",
+    "Journee": "3",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-19",
+    "Journee": "4",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-23",
+    "Journee": "Deuxième tour",
+    "adversaire": "Stade Malien",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2020-12-26",
+    "Journee": "5",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-01-06",
+    "Journee": "Deuxième tour",
+    "adversaire": "Stade Malien",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-02-16",
+    "Journee": "6",
+    "adversaire": "FUS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-02-19",
+    "Journee": "7",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-02-23",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-02-28",
+    "Journee": "Phase de poules",
+    "adversaire": "Kaizer Chiefs",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-03-06",
+    "Journee": "Phase de poules",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-03-11",
+    "Journee": "9",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-03-16",
+    "Journee": "Phase de poules",
+    "adversaire": "Horoya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-03-21",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-03",
+    "Journee": "Phase de poules",
+    "adversaire": "Kaizer Chiefs",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-07",
+    "Journee": "11",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-10",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-15",
+    "Journee": "12",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-25",
+    "Journee": "13",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-04-29",
+    "Journee": "14",
+    "adversaire": "SCCM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-02",
+    "Journee": "8",
+    "adversaire": "RSB",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-09",
+    "Journee": "15",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-14",
+    "Journee": "Quart-finale",
+    "adversaire": "MCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-18",
+    "Journee": "18",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-22",
+    "Journee": "Quart-finale",
+    "adversaire": "MCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-26",
+    "Journee": "20",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-05-30",
+    "Journee": "21",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-03",
+    "Journee": "16",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-09",
+    "Journee": "17",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-13",
+    "Journee": "19",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-16",
+    "Journee": "22",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-19",
+    "Journee": "Demi-finale",
+    "adversaire": "Kaizer Chiefs",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-22",
+    "Journee": "23",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-26",
+    "Journee": "Demi-finale",
+    "adversaire": "Kaizer Chiefs",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-06-30",
+    "Journee": "24",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-03",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-07",
+    "Journee": "26",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-14",
+    "Journee": "27",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-18",
+    "Journee": "28",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-24",
+    "Journee": "29",
+    "adversaire": "SCCM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2020/21",
+    "dateMatch": "2021-07-28",
+    "Journee": "30",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-09-12",
+    "Journee": "1",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-09-19",
+    "Journee": "2",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-09-26",
+    "Journee": "3",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-09-29",
+    "Journee": "4",
+    "adversaire": "CAYB",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-03",
+    "Journee": "5",
+    "adversaire": "SCCM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-17",
+    "Journee": "Deuxième tour",
+    "adversaire": "Herats of Oak",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-21",
+    "Journee": "6",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-24",
+    "Journee": "Deuxième tour",
+    "adversaire": "Herats of Oak",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-28",
+    "Journee": "7",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-10-31",
+    "Journee": "8",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-11-03",
+    "Journee": "9",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-11-06",
+    "Journee": "10",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-11-19",
+    "Journee": "11",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-11-23",
+    "Journee": "12",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-12-18",
+    "Journee": "13",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-12-24",
+    "Journee": "14",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2021-12-28",
+    "Journee": "15",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-05",
+    "Journee": "16",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-11",
+    "Journee": "Phase de poules",
+    "adversaire": "Sagrada Esperança",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-15",
+    "Journee": "17",
+    "adversaire": "RCOZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-19",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-23",
+    "Journee": "18",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-02-26",
+    "Journee": "Phase de poules",
+    "adversaire": "Zamalek",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-03-01",
+    "Journee": "19",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-03-05",
+    "Journee": "20",
+    "adversaire": "SCCM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-03-11",
+    "Journee": "Phase de poules",
+    "adversaire": "Zamalek",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-03-19",
+    "Journee": "Phase de poules",
+    "adversaire": "Sagrada Esperança",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-04-02",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-04-16",
+    "Journee": "Quart-finale",
+    "adversaire": "CR Belouizdad",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-04-23",
+    "Journee": "Quart-finale",
+    "adversaire": "CR Belouizdad",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-04-27",
+    "Journee": "21",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-04-30",
+    "Journee": "22",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-05-07",
+    "Journee": "Demi-finale",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-05-13",
+    "Journee": "Demi-finale",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-05-18",
+    "Journee": "23",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-05-22",
+    "Journee": "24",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-05-30",
+    "Journee": "Finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-06-16",
+    "Journee": "25",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-06-19",
+    "Journee": "26",
+    "adversaire": "JSS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-06-22",
+    "Journee": "27",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-06-25",
+    "Journee": "28",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-06-29",
+    "Journee": "29",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2021/22",
+    "dateMatch": "2022-07-04",
+    "Journee": "30",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022",
+    "dateMatch": "2022-09-10",
+    "Journee": "Finale",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022",
+    "dateMatch": "2023-02-04",
+    "Journee": "2e tour",
+    "adversaire": "Al-Hilal - Arabie Saoudite",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-09-02",
+    "Journee": "1",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-09-05",
+    "Journee": "2",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-09-18",
+    "Journee": "3",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-02",
+    "Journee": "4",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-09",
+    "Journee": "Deuxième tour",
+    "adversaire": "Rivers United",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-16",
+    "Journee": "Deuxième tour",
+    "adversaire": "Rivers United",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-19",
+    "Journee": "5",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-23",
+    "Journee": "6",
+    "adversaire": "RCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-10-29",
+    "Journee": "7",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-11-06",
+    "Journee": "8",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2022-12-29",
+    "Journee": "9",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-05",
+    "Journee": "10",
+    "adversaire": "SCCM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-08",
+    "Journee": "11",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-13",
+    "Journee": "12",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-19",
+    "Journee": "13",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-22",
+    "Journee": "14",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-25",
+    "Journee": "15",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-01-29",
+    "Journee": "16",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-02-17",
+    "Journee": "Phase de poules",
+    "adversaire": "JS Kabylie - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-02-21",
+    "Journee": "17",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-02-24",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-02-28",
+    "Journee": "18",
+    "adversaire": "OCK",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-03-03",
+    "Journee": "polues",
+    "adversaire": "Vita Club - RDC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-03-07",
+    "Journee": "19",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-03-11",
+    "Journee": "Phase de poules",
+    "adversaire": "Petro Luanda",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-03-14",
+    "Journee": "20",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-03-18",
+    "Journee": "Phase de poules",
+    "adversaire": "Vita Club - RDC",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-01",
+    "Journee": "Phase de poules",
+    "adversaire": "JS Kabylie - Algérie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-06",
+    "Journee": "21",
+    "adversaire": "RCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-09",
+    "Journee": "22",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-16",
+    "Journee": "23",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-22",
+    "Journee": "Quart-finale",
+    "adversaire": "Simba - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-04-28",
+    "Journee": "Quart-finale",
+    "adversaire": "Simba - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-05-03",
+    "Journee": "24",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-05-06",
+    "Journee": "25",
+    "adversaire": "SCCM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-05-13",
+    "Journee": "Demi-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-05-20",
+    "Journee": "Demi-finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-05-29",
+    "Journee": "26",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-04",
+    "Journee": "Finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-11",
+    "Journee": "Finale",
+    "adversaire": "Al Ahly",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-14",
+    "Journee": "27",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-17",
+    "Journee": "28",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-20",
+    "Journee": "29",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2022/23",
+    "dateMatch": "2023-06-23",
+    "Journee": "30",
+    "adversaire": "MAS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-10-22",
+    "Journee": "Quart-finale",
+    "adversaire": "Enyimba",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-10-26",
+    "Journee": "Quart-finale",
+    "adversaire": "Enyimba",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-10-29",
+    "Journee": "Demi-finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-11-01",
+    "Journee": "Demi-finale",
+    "adversaire": "EST",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-11-05",
+    "Journee": "Finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023",
+    "dateMatch": "2023-11-12",
+    "Journee": "Finale",
+    "adversaire": "Sundowns / AFS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-08-31",
+    "Journee": "1",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-09-03",
+    "Journee": "2",
+    "adversaire": "SCCM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-09-17",
+    "Journee": "Deuxième tour",
+    "adversaire": "Hafia FC - Guinée Conakry",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-09-21",
+    "Journee": "3",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-09-24",
+    "Journee": "4",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-09-30",
+    "Journee": "Deuxième tour",
+    "adversaire": "Hafia FC - Guinée Conakry",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-10-04",
+    "Journee": "5",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-10-07",
+    "Journee": "6",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-11-25",
+    "Journee": "Phase de poules",
+    "adversaire": "Galaxy - Bostwana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-11-28",
+    "Journee": "10",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-02",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-06",
+    "Journee": "7",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-09",
+    "Journee": "Phase de poules",
+    "adversaire": "Simba - Tanzanie",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-12",
+    "Journee": "8",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-19",
+    "Journee": "Phase de poules",
+    "adversaire": "Simba - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-23",
+    "Journee": "9",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-26",
+    "Journee": "11",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2023-12-29",
+    "Journee": "13",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-01-03",
+    "Journee": "14",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-01-07",
+    "Journee": "15",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-01-11",
+    "Journee": "12",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-02-07",
+    "Journee": "16",
+    "adversaire": "FUS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-02-11",
+    "Journee": "17",
+    "adversaire": "SCCM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-02-14",
+    "Journee": "18",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-02-17",
+    "Journee": "19",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-02-24",
+    "Journee": "Phase de poules",
+    "adversaire": "Galaxy - Bostwana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-02",
+    "Journee": "Phase de poules",
+    "adversaire": "ASEC Mimosa - CI",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-05",
+    "Journee": "20",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-09",
+    "Journee": "23",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-12",
+    "Journee": "21",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-17",
+    "Journee": "24",
+    "adversaire": "CAYB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-03-21",
+    "Journee": "22",
+    "adversaire": "MCO",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-04-13",
+    "Journee": "25",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-04-20",
+    "Journee": "26",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-04-28",
+    "Journee": "27",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-05-28",
+    "Journee": "28",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-06-02",
+    "Journee": "29",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2023/24",
+    "dateMatch": "2024-06-14",
+    "Journee": "30",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-08-30",
+    "Journee": "1",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-09-14",
+    "Journee": "2",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-09-20",
+    "Journee": "3",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-09-28",
+    "Journee": "4",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-10-05",
+    "Journee": "5",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-10-19",
+    "Journee": "6",
+    "adversaire": "SCCM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-10-23",
+    "Journee": "7",
+    "adversaire": "CODM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-10-26",
+    "Journee": "8",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-11-03",
+    "Journee": "9",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-11-09",
+    "Journee": "10",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-11-22",
+    "Journee": "11",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-11-29",
+    "Journee": "12",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-12-14",
+    "Journee": "13",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-12-19",
+    "Journee": "14",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-12-23",
+    "Journee": "15",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2024-12-28",
+    "Journee": "16",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-01-04",
+    "Journee": "17",
+    "adversaire": "MAT",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-01-12",
+    "Journee": "18",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-01-19",
+    "Journee": "19",
+    "adversaire": "DHJ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-02-09",
+    "Journee": "20",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-02-15",
+    "Journee": "21",
+    "adversaire": "SCCM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-02-22",
+    "Journee": "22",
+    "adversaire": "CODM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-02-25",
+    "Journee": "23",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-03-09",
+    "Journee": "24",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-03-15",
+    "Journee": "25",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-04-12",
+    "Journee": "26",
+    "adversaire": "RCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-04-23",
+    "Journee": "27",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-05-03",
+    "Journee": "28",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-05-08",
+    "Journee": "29",
+    "adversaire": "JSS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2024/25",
+    "dateMatch": "2025-05-11",
+    "Journee": "30",
+    "adversaire": "RCAZ",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025",
+    "dateMatch": "2025-06-18",
+    "Journee": "Phase de poules",
+    "adversaire": "Manchester City - Angleterre",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025",
+    "dateMatch": "2025-06-22",
+    "Journee": "Phase de poules",
+    "adversaire": "Juventus - Italie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025",
+    "dateMatch": "2025-06-26",
+    "Journee": "Phase de poules",
+    "adversaire": "Al Ain - Émirats Arabes Unis",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-09-12",
+    "Journee": "1",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-09-19",
+    "Journee": "2",
+    "adversaire": "USYM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-09-28",
+    "Journee": "3",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-10-03",
+    "Journee": "4",
+    "adversaire": "CODM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-10-19",
+    "Journee": "2e tour",
+    "adversaire": "Ashanti Kotoko - Ghana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-10-24",
+    "Journee": "2e tour",
+    "adversaire": "Ashanti Kotoko - Ghana",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-10-29",
+    "Journee": "5",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-11-02",
+    "Journee": "7",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-11-05",
+    "Journee": "6",
+    "adversaire": "HUSA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-11-09",
+    "Journee": "8",
+    "adversaire": "OCS",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-11-23",
+    "Journee": "Groupe B",
+    "adversaire": "Nairobi United - Kenya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2025-11-28",
+    "Journee": "Groupe B",
+    "adversaire": "Azam FC - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-01-25",
+    "Journee": "Groupe B",
+    "adversaire": "AS Maniema Union - RD Congo",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-02-01",
+    "Journee": "Groupe B",
+    "adversaire": "AS Maniema Union - RD Congo",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-02-08",
+    "Journee": "Groupe B",
+    "adversaire": "Nairobi United - Kenya",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-02-15",
+    "Journee": "Groupe B",
+    "adversaire": "Azam FC - Tanzanie",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-02-21",
+    "Journee": "13",
+    "adversaire": "OD",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-03-01",
+    "Journee": "14",
+    "adversaire": "RSB",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-03-04",
+    "Journee": "9",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-03-08",
+    "Journee": "15",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-03-15",
+    "Journee": "Quart de finale aller",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-03-22",
+    "Journee": "Quart de finale retour",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-04-03",
+    "Journee": "10",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-04-06",
+    "Journee": "11",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-04-12",
+    "Journee": "12",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-04-25",
+    "Journee": "16",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-04-29",
+    "Journee": "17",
+    "adversaire": "USYM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-05-03",
+    "Journee": "18",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-05-06",
+    "Journee": "19",
+    "adversaire": "CODM",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-05-09",
+    "Journee": "20",
+    "adversaire": "RCA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-05-17",
+    "Journee": "Seixième de finale",
+    "adversaire": "RBM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-05-23",
+    "Journee": "21",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-03",
+    "Journee": "22",
+    "adversaire": "IRT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-08",
+    "Journee": "23",
+    "adversaire": "OCS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-14",
+    "Journee": "24",
+    "adversaire": "FAR",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-18",
+    "Journee": "25",
+    "adversaire": "FUS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-21",
+    "Journee": "26",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-25",
+    "Journee": "27",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-06-28",
+    "Journee": "28",
+    "adversaire": "OD",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-07-02",
+    "Journee": "29",
+    "adversaire": "RSB",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2025/26",
+    "dateMatch": "2026-07-05",
+    "Journee": "30",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-09-26",
+    "Journee": "1",
+    "adversaire": "WST - Wydad Temara",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-10-03",
+    "Journee": "2",
+    "adversaire": "DHJ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-10-11",
+    "Journee": "3",
+    "adversaire": "CODM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-10-18",
+    "Journee": "4",
+    "adversaire": "USAT - Amal Tiznit",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-10-24",
+    "Journee": "5",
+    "adversaire": "UTS-TOUARGA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-10-31",
+    "Journee": "6",
+    "adversaire": "MAT",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-11-07",
+    "Journee": "7",
+    "adversaire": "KACM",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-12-06",
+    "Journee": "9",
+    "adversaire": "RCAZ",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-12-13",
+    "Journee": "10",
+    "adversaire": "MAS",
+    "statut": "a_verifier",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-12-24",
+    "Journee": "11",
+    "adversaire": "RCA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-12-27",
+    "Journee": "12",
+    "adversaire": "HUSA",
+    "statut": "evenements_documentes_non_exhaustif",
+    "exhaustif": false
+  },
+  {
+    "saison": "2026/27",
+    "dateMatch": "2026-12-30",
+    "Journee": "8",
+    "adversaire": "FAR",
+    "statut": "a_verifier",
+    "exhaustif": false
+  }
+]
