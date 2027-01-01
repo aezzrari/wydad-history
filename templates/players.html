@@ -193,9 +193,31 @@
         font-size: 1.2rem;
         color: var(--text-muted);
     }
+    .stat-link { border: 0; background: none; color: var(--wac-red); font: inherit;
+        padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+    .stat-link:hover { background: #fff1f2; border-radius: 5px; }
+    .stat-link:focus-visible { outline: 2px solid var(--wac-red); outline-offset: 2px; }
+    #player-matches-title { margin-top: 24px; }
+    #player-matches .stats-table td { white-space: nowrap; }
+    #player-matches [data-back-players] { margin-bottom: 16px; }
+    [hidden] { display: none !important; }
 </style>
 
 <div class="players-container">
+    <section id="player-matches" hidden aria-labelledby="player-matches-title">
+        <button type="button" class="btn-premium" data-back-players>← Retour aux statistiques globales des joueurs</button>
+        <h2 id="player-matches-title" tabindex="-1"></h2>
+        <p id="player-matches-summary"></p>
+        <p>Les pénalties sont distincts des TAB en séance. Leur relevé historique reste partiel.</p>
+        <div class="stats-card table-wrapper">
+            <table class="stats-table">
+                <thead><tr><th>Date</th><th>Saison</th><th>Compétition</th><th>Adversaire</th><th>Lieu</th><th>Statut</th><th>Min.</th><th>Buts</th><th>CJ</th><th>CR</th><th>Pénalties marqués / ratés</th><th>TAB marqués / ratés</th><th>Match</th></tr></thead>
+                <tbody id="player-matches-body"></tbody>
+            </table>
+        </div>
+        <button type="button" class="btn-premium" data-back-players>← Retour aux statistiques globales des joueurs</button>
+    </section>
+    <div id="players-global">
     <h1 class="page-title">JOUEURS</h1>
     <p class="page-subtitle">Performances individuelles et statistiques par joueur</p>
     <p class="page-subtitle" id="penalty-coverage-note">
@@ -343,6 +365,8 @@
     </div>
 </div>
 
+</div>
+<script src="{{ url_for('static', filename='js/player-matches.js') }}"></script>
 <script>
     const rawData = {{ raw_data | tojson | safe }};
 
@@ -439,6 +463,8 @@
             return scored || missed ? `<span title="Pénalties marqués / ratés pendant le match">✅${scored} ❌${missed}</span>` : "";
         }
 
+        const decorateMatchLinks = createPlayerMatches(rawData, name => window.selectPlayer(name));
+
         function updateStats() {
             const fPlayer = filterPlayer.value.toLowerCase();
             const fSaison = filterSaison.value;
@@ -501,7 +527,7 @@
             const seasonalBtn = document.getElementById('btn-seasonal');
             const seasonalBody = document.getElementById('seasonal-body');
 
-            if (fPlayer !== "" && Object.keys(seasonalBreakdown).length > 0) {
+            if (fPlayer !== "" && Object.keys(playerStats).length === 1 && Object.keys(seasonalBreakdown).length > 0) {
                 seasonalCard.style.display = 'block';
                 seasonalBtn.style.display = 'inline-flex';
                 
@@ -539,7 +565,7 @@
 
                 document.getElementById('seasonal-foot').innerHTML = `
                     <tr>
-                        <td style="text-align: left; padding-left: 20px;">TOTAL CARRIÈRE</td>
+                        <td style="text-align: left; padding-left: 20px;">TOTAL (FILTRES ACTIFS)</td>
                         <td>${tM}</td>
                         <td style="color: var(--wac-red);">${tG}</td>
                         <td>${tY}</td>
@@ -585,6 +611,7 @@
                 </tr>
                 `;
             }).join('') || '<tr><td colspan="9">Aucune donnée</td></tr>';
+            decorateMatchLinks(playerStats, seasonalBreakdown);
         }
 
         function renderTable(id, data, cols) {
