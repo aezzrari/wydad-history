@@ -3,7 +3,7 @@
 État au 1er janvier 2027 : **partiel, non exhaustif**.
 
 586 matchs avec formation inventoriés. 92 matchs disposent désormais de relevés sourcés de pénalties.
-85 pénalties marqués et 16 ratés recensés.
+85 pénalties marqués et 17 ratés recensés.
 
 Les zéros des autres lignes signifient « aucun événement recensé », pas « absence vérifiée ». Les archives de saisons ne recensent pas systématiquement les pénalties ratés.
 Les buts, minutes, cartons, résultats et séances de tirs au but existants ne sont pas modifiés.

@@ -40,6 +40,14 @@ class PenaltyEvidenceTests(unittest.TestCase):
         self.assertTrue(all(row['exhaustif'] is False for row in audit))
         self.assertEqual(self.evidence['status'], 'partial')
 
+    def test_jabrane_husa_2020_has_both_a_miss_and_a_goal(self):
+        row = next(row for row in self.rows if row['dateMatch'] == '2020-10-04' and row['Joueur'] == 'Y. Jabrane')
+        self.assertEqual(row['Buts'], '1')
+        self.assertEqual(row['Penalty_Marque'], '1')
+        self.assertEqual(row['Penalty_Rate'], '1')
+        self.assertEqual(row['TAB_Marque'], '0')
+        self.assertEqual(row['TAB_Rate'], '0')
+
     def test_public_sources_and_stats_disclose_incomplete_coverage(self):
         with app.app.test_request_context('/penalties'):
             page = app.penalty_sources()
