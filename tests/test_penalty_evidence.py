@@ -78,17 +78,23 @@ class PenaltyEvidenceTests(unittest.TestCase):
         self.assertEqual(row['TAB_Marque'], '0')
         self.assertEqual(row['TAB_Rate'], '0')
 
-    def test_public_sources_and_stats_disclose_incomplete_coverage(self):
-        with app.app.test_request_context('/penalties'):
-            page = app.penalty_sources()
-        self.assertIn('Vérification historique partielle', page)
-        self.assertIn('A. Ajeddou', page)
-        self.assertIn('H. Ziyech', page)
-        self.assertIn('https://', page)
-        with app.app.test_request_context('/players'):
-            page = app.players()
-        self.assertIn('penalty-coverage-note', page)
-        self.assertIn('href="/penalties"', page)
+    def test_audit_is_private_and_absent_from_public_pages(self):
+        with app.app.test_client() as client:
+            self.assertEqual(client.get('/penalties').status_code, 404)
+            response = client.get('/admin/penalties')
+            self.assertEqual(response.status_code, 302)
+            self.assertTrue(response.location.endswith('/login'))
+            for url in ['/players', '/formation/2019-20_2020-10-04_28_HUSA']:
+                response = client.get(url)
+                self.assertEqual(response.status_code, 200)
+                page = response.get_data(as_text=True)
+                for internal_text in ['points à compléter', 'historique partiel', 'href="/penalties', 'href="/admin/penalties']:
+                    self.assertNotIn(internal_text, page)
+            with client.session_transaction() as session:
+                session['logged_in'] = True
+            response = client.get('/admin/penalties')
+            self.assertEqual(response.status_code, 200)
+            self.assertIn('Vérification historique partielle', response.get_data(as_text=True))
 
 
 if __name__ == '__main__':

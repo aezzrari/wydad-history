@@ -208,7 +208,7 @@
         <button type="button" class="btn-premium" data-back-players>← Retour aux statistiques globales des joueurs</button>
         <h2 id="player-matches-title" tabindex="-1"></h2>
         <p id="player-matches-summary"></p>
-        <p>Les pénalties sont distincts des TAB en séance. Leur relevé historique reste partiel.</p>
+        <p>Les pénalties sont distincts des TAB en séance.</p>
         <div class="stats-card table-wrapper">
             <table class="stats-table">
                 <thead><tr><th>Date</th><th>Saison</th><th>Compétition</th><th>Adversaire</th><th>Lieu</th><th>Statut</th><th>Min.</th><th>Buts</th><th>CJ</th><th>CR</th><th>Pénalties marqués / ratés</th><th>TAB marqués / ratés</th><th>Match</th></tr></thead>
@@ -220,10 +220,6 @@
     <div id="players-global">
     <h1 class="page-title">JOUEURS</h1>
     <p class="page-subtitle">Performances individuelles et statistiques par joueur</p>
-    <p class="page-subtitle" id="penalty-coverage-note">
-        Pénalties pendant le match, hors séances de tirs au but.
-        <a href="{{ url_for('penalty_sources') }}">Contrôle des matchs avec formation, sources et points à compléter</a>.
-    </p>
 
     <!-- Filters -->
     <div class="glass-card filters-grid">

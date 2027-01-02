@@ -788,7 +788,8 @@ def matchs():
     matches = df.to_dict(orient="records")
     return render_template("matchs.html", matches=matches)
 
-@app.route('/penalties')
+@app.route('/admin/penalties')
+@login_required
 def penalty_sources():
     with open(os.path.join(app.root_path, 'data', 'penalty_evidence.json'), encoding='utf-8') as source_file:
         evidence = json.load(source_file)
