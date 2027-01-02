@@ -4,12 +4,43 @@
 <main style="max-width: 1200px; margin: auto; padding: 24px;">
     <a href="{{ url_for('players') }}">← Statistiques joueurs</a>
     <h1>Pénalties recensés</h1>
+    <p><strong>{{ reviewed_count }} / {{ match_count }} matchs avec formation examinés</strong>.
+       {{ limited_count }} matchs nécessitent encore des compléments de sources.</p>
     <p><strong>Vérification historique partielle</strong> — mise à jour : {{ updated }}.</p>
     <p>{{ scored }} pénalties marqués et {{ missed }} ratés documentés sur {{ documented_count }} matchs,
        parmi {{ match_count }} matchs disposant d’une formation.</p>
     <p>Ces chiffres ne constituent pas un total historique exhaustif. Les sources peuvent omettre des événements,
        notamment les pénalties ratés. Un zéro dans les statistiques signifie « aucun pénalty recensé ».
        Les séances de tirs au but restent séparées ; les pénalties marqués pendant le match sont déjà inclus dans les buts.</p>
+    <details id="match-audit" style="margin: 24px 0;">
+        <summary style="cursor: pointer; font-weight: bold;">Voir le contrôle des {{ match_count }} matchs et leurs sources</summary>
+        <p>« Compte rendu contrôlé » signifie que les événements publiés ont été examinés.
+           Cela ne garantit pas qu’une source n’a omis aucun pénalty raté. Les omissions repérées ont été complétées par d’autres sources.</p>
+        <label for="audit-search">Rechercher une saison, une date ou un adversaire</label>
+        <input id="audit-search" type="search" placeholder="Ex. 2019/20 ou HUSA" style="margin: 10px; padding: 8px;">
+        <label><input id="audit-limited" type="checkbox"> Sources à compléter uniquement</label>
+        <div style="overflow-x: auto; max-height: 600px;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead><tr><th>Date</th><th>Saison</th><th>Adversaire</th><th>Contrôle</th><th>Sources et observations</th></tr></thead>
+                <tbody id="audit-body">
+                {% for match in audit %}
+                    <tr data-limited="{{ 'true' if match.issues else 'false' }}" style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 10px 4px;"><a href="{{ url_for('formation', match_key=match.match_key) }}">{{ match.dateMatch }}</a></td>
+                        <td>{{ match.saison }}</td><td>{{ match.equipe }}</td>
+                        <td>{{ 'Sources à compléter' if match.issues else 'Compte rendu contrôlé' }}</td>
+                        <td>
+                            {% for source in match.sources %}<a href="{{ source }}" target="_blank" rel="noopener noreferrer">Source {{ loop.index }}</a> {% endfor %}
+                            {% for issue in match.issues %}<div>{{ issue }}</div>{% endfor %}
+                            {% if match.date_note %}<div>{{ match.date_note }} Date de la source : {{ match.source_date }}.</div>{% endif %}
+                            {% if match.note %}<div>{{ match.note }}</div>{% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+            <p id="audit-empty" hidden>Aucun match ne correspond à ces filtres.</p>
+        </div>
+    </details>
     <div style="overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; text-align: left;">
             <thead><tr><th>Date</th><th>Saison</th><th>Adversaire</th><th>Joueur</th><th>Marqués</th><th>Ratés</th><th>Source</th></tr></thead>
@@ -19,11 +50,30 @@
                     <td style="padding: 10px 4px;"><a href="{{ url_for('formation', match_key=event.match_key) }}">{{ event.dateMatch }}</a></td>
                     <td>{{ event.saison }}</td><td>{{ event.equipe }}</td><td>{{ event.Joueur }}</td>
                     <td>{{ event.Penalty_Marque }}</td><td>{{ event.Penalty_Rate }}</td>
-                    <td><a href="{{ event.source }}" target="_blank" rel="noopener noreferrer">Consulter</a></td>
+                    <td><a href="{{ event.source }}" target="_blank" rel="noopener noreferrer">Consulter</a>
+                        {% for source in event.additional_sources %}<a href="{{ source }}" target="_blank" rel="noopener noreferrer">Recoupement {{ loop.index }}</a> {% endfor %}
+                        {% if event.note %}<div>{{ event.note }}</div>{% endif %}
+                    </td>
                 </tr>
             {% endfor %}
             </tbody>
         </table>
     </div>
 </main>
+<script>
+    const auditSearch = document.getElementById('audit-search');
+    const auditLimited = document.getElementById('audit-limited');
+    function filterAudit() {
+        const search = auditSearch.value.trim().toLocaleLowerCase();
+        let visible = 0;
+        document.querySelectorAll('#audit-body tr').forEach(row => {
+            row.hidden = !Array.from(row.cells).slice(0, 3).map(cell => cell.textContent).join(' ').toLocaleLowerCase().includes(search)
+                || (auditLimited.checked && row.dataset.limited !== 'true');
+            if (!row.hidden) visible++;
+        });
+        document.getElementById('audit-empty').hidden = visible > 0;
+    }
+    auditSearch.addEventListener('input', filterAudit);
+    auditLimited.addEventListener('change', filterAudit);
+</script>
 {% endblock %}

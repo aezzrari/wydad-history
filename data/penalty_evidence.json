@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "status": "partial",
   "scope": "Pénalties pendant le match uniquement ; séances TAB exclues. Aucun zéro historique ne constitue une absence vérifiée.",
   "events": [
@@ -11,7 +11,30 @@
       "Joueur": "A. Ajeddou",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/journal/2011/Ligue-des-champions-d-Afrique_Le-Wydad-punit-le-Mouloudia-d-Alger/154475.html"
+      "source": "https://lematin.ma/journal/2011/Ligue-des-champions-d-Afrique_Le-Wydad-punit-le-Mouloudia-d-Alger/154475.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/1107518"
+      ]
+    },
+    {
+      "saison": "2011",
+      "dateMatch": "2011-08-15",
+      "Journee": "Phase de poules",
+      "adversaire": "EST",
+      "Joueur": "Y. Kaddioui",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/1107519"
+    },
+    {
+      "saison": "2011",
+      "dateMatch": "2011-09-16",
+      "Journee": "Phase de poules",
+      "adversaire": "MCA",
+      "Joueur": "A. Ajeddou",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/1107522"
     },
     {
       "saison": "2012/13",
@@ -21,7 +44,10 @@
       "Joueur": "P. Andersson",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/journal/2013/Championnat-Pro-Elite-1-WAC-FUS--1-0_Le-Wydad-piege-le-FUS-et-l-arbitre-Yaacoubi/180259.html"
+      "source": "https://lematin.ma/journal/2013/Championnat-Pro-Elite-1-WAC-FUS--1-0_Le-Wydad-piege-le-FUS-et-l-arbitre-Yaacoubi/180259.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2286134"
+      ]
     },
     {
       "saison": "2013/14",
@@ -31,7 +57,23 @@
       "Joueur": "A. Asbahi",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://lematin.ma/supplement/sport/2013/championnat-pro-elite1-7e-journee-wac-mat-un-sommet-sans-ferveur/championnat-pro-elite-1-wac-mat-2-2-les-winners-gachent-la-fete/190526.html"
+      "source": "https://lematin.ma/supplement/sport/2013/championnat-pro-elite1-7e-journee-wac-mat-un-sommet-sans-ferveur/championnat-pro-elite-1-wac-mat-2-2-les-winners-gachent-la-fete/190526.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2380927"
+      ]
+    },
+    {
+      "saison": "2013/14",
+      "dateMatch": "2013-11-29",
+      "Journee": "11",
+      "adversaire": "RSB",
+      "Joueur": "M. Ivona",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://lematin.ma/supplement/sport/2013/championnat-pro-elite-1-11e-journee_le-mat-marque-le-pas-le-wac-revient/championnat-pro-elite-111e-journee-wydad-rsb-3-2_le-wac-pointe-son-nez/192265/amp",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2385251"
+      ]
     },
     {
       "saison": "2013/14",
@@ -51,7 +93,20 @@
       "Joueur": "M. Ivona",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.fotmob.com/fr/matches/wydad-casablanca-vs-ass-sale/f2xoin9"
+      "source": "https://www.fotmob.com/fr/matches/wydad-casablanca-vs-ass-sale/f2xoin9",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2524560"
+      ]
+    },
+    {
+      "saison": "2014/15",
+      "dateMatch": "2015-02-01",
+      "Journee": "17",
+      "adversaire": "MAS",
+      "Joueur": "B. Koné",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2529873"
     },
     {
       "saison": "2014/15",
@@ -61,7 +116,10 @@
       "Joueur": "M. Ivona",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/journal/2015/championnat-pro-elite-1-20e-journee_le-wydad-casablanca--assomme-le-kawkab-marrakech/218294/amp"
+      "source": "https://lematin.ma/journal/2015/championnat-pro-elite-1-20e-journee_le-wydad-casablanca--assomme-le-kawkab-marrakech/218294/amp",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2541769"
+      ]
     },
     {
       "saison": "2015/16",
@@ -71,7 +129,21 @@
       "Joueur": "R. El Hajhouj",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/journal/2015/le-wydad-conforte-sa-premiere-place/234709.html"
+      "source": "https://lematin.ma/journal/2015/le-wydad-conforte-sa-premiere-place/234709.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2625454"
+      ]
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-03-06",
+      "Journee": "Premier tour",
+      "adversaire": "AS Douanes Niamey - Niger",
+      "Joueur": "R. El Hajhouj",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.matchendirect.fr/live-score/douanes-niamey-wac-casablanca_aaadbt4507ey26v6ggrly31m1.html",
+      "note": "Pénalty marqué en fin de rencontre ; qualification malgré la défaite 2-1."
     },
     {
       "saison": "2016",
@@ -81,7 +153,11 @@
       "Joueur": "R. El Hajhouj",
       "Penalty_Marque": 2,
       "Penalty_Rate": 0,
-      "source": "https://tribuna.com/fr/match/101203750/"
+      "source": "https://sport.le360.ma/ldc-afrique/ligue-des-champions-dafrique-le-wac-etrille-le-cnaps-6572/",
+      "additional_sources": [
+        "https://tribuna.com/fr/match/101203750/",
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2670547"
+      ]
     },
     {
       "saison": "2016",
@@ -91,7 +167,33 @@
       "Joueur": "R. El Hajhouj",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/journal/2016/le-wydad-assomme-mazembe-et-prend-une-serieuse-option-sur-la-qualification/245201.html"
+      "source": "https://lematin.ma/journal/2016/le-wydad-assomme-mazembe-et-prend-une-serieuse-option-sur-la-qualification/245201.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2676042"
+      ]
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-08-14",
+      "Journee": "Phase de poules",
+      "adversaire": "ASEC Mimosa - CI",
+      "Joueur": "R. El Hajhouj",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2694561"
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-09-24",
+      "Journee": "Demi-finale",
+      "adversaire": "Zamalek",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://lematin.ma/journal/2016/le-wydad-rate-la-finale-mais-sauve-l-honneur/254898.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2753494"
+      ]
     },
     {
       "saison": "2016/17",
@@ -101,7 +203,20 @@
       "Joueur": "W. Jibor",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://globalsportsarchive.com/en/soccer/match/2016-10-23/as-far-vs-wydad-athletic-club/680920"
+      "source": "https://globalsportsarchive.com/en/soccer/match/2016-10-23/as-far-vs-wydad-athletic-club/680920",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2875842"
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2016-10-28",
+      "Journee": "7",
+      "adversaire": "DHJ",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2876460"
     },
     {
       "saison": "2016/17",
@@ -111,7 +226,20 @@
       "Joueur": "W. Jibor",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://lematin.ma/express/2016/le-wydad-de-casablanca-maintient-le-cap/259244.html"
+      "source": "https://lematin.ma/express/2016/le-wydad-de-casablanca-maintient-le-cap/259244.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2878339"
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2016-12-11",
+      "Journee": "12",
+      "adversaire": "HUSA",
+      "Joueur": "W. Jibor",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2878358"
     },
     {
       "saison": "2016/17",
@@ -121,7 +249,10 @@
       "Joueur": "W. Jibor",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.fotmob.com/matches/kac-kenitra-vs-wydad-casablanca/9kfq0b0"
+      "source": "https://www.fotmob.com/matches/kac-kenitra-vs-wydad-casablanca/9kfq0b0",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2890354"
+      ]
     },
     {
       "saison": "2016/17",
@@ -131,7 +262,20 @@
       "Joueur": "W. Jibor",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://aujourdhui.ma/une/botola-pro-le-wydad-a-trois-points-du-sacre"
+      "source": "https://aujourdhui.ma/une/botola-pro-le-wydad-a-trois-points-du-sacre",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2912009"
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2017-06-13",
+      "Journee": "30",
+      "adversaire": "FUS",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2912025"
     },
     {
       "saison": "2017/18",
@@ -143,7 +287,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Difaâ El Jadidi]]"
+      "source_opponent": "[[Difaâ El Jadidi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2929728"
+      ]
     },
     {
       "saison": "2017/18",
@@ -155,7 +302,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Olympique Khouribga]]"
+      "source_opponent": "[[Olympique Khouribga]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2975813"
+      ]
     },
     {
       "saison": "2017/18",
@@ -167,7 +317,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Olympique Khouribga]]"
+      "source_opponent": "[[Olympique Khouribga]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2975813"
+      ]
     },
     {
       "saison": "2017",
@@ -179,7 +332,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "report": "https://www.fifa.com/clubworldcup/matches/round=279809/match=300398165/report.html",
-      "source_opponent": "{{flagicon|JPN}} [[Urawa Red Diamonds]]"
+      "source_opponent": "{{flagicon|JPN}} [[Urawa Red Diamonds]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2982113"
+      ]
+    },
+    {
+      "saison": "2017/18",
+      "dateMatch": "2017-12-21",
+      "Journee": "6",
+      "adversaire": "CRA",
+      "Joueur": "A. Khadrouf",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2950558"
     },
     {
       "saison": "2018",
@@ -189,7 +355,10 @@
       "Joueur": "W. El Karti",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://albayane.press.ma/superwac-trone-lafrique.html"
+      "source": "https://albayane.press.ma/superwac-trone-lafrique.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3010190"
+      ]
     },
     {
       "saison": "2017/18",
@@ -201,7 +370,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Olympique Khouribga]]"
+      "source_opponent": "[[Olympique Khouribga]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3029206"
+      ]
+    },
+    {
+      "saison": "2017/18",
+      "dateMatch": "2018-04-21",
+      "Journee": "26",
+      "adversaire": "KACM",
+      "Joueur": "A. Atouchi",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3034353"
     },
     {
       "saison": "2017/18",
@@ -213,7 +395,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Wydad_AC_season",
       "source_date": "2018-05-20",
-      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source."
+      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source.",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3043081"
+      ]
     },
     {
       "saison": "2018/19",
@@ -225,7 +410,21 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Olympic Safi]]"
+      "source_opponent": "[[Olympic Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3076787"
+      ]
+    },
+    {
+      "saison": "2018/19",
+      "dateMatch": "2018-11-22",
+      "Journee": "2",
+      "adversaire": "CAYB",
+      "Joueur": "W. Jibor",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://m.elbotola.com/article/2018-11-22-16-29-995.html/",
+      "note": "Pénalty repoussé, repris par B. Aouk : le but sur le rebond n’est pas un pénalty marqué."
     },
     {
       "saison": "2018/19",
@@ -237,7 +436,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "http://www.cafonline.com/en-us/competitions/championsleague20182019/MatchDetails?MatchId=xPQAbjs55DemTpB5i3iZTrL%2fqHEB1SvYpnj7RdkLrfik5QVKWui0Qds9ysdt6fiP",
-      "source_opponent": "[[ASC Diaraf]] {{flagicon|SEN}}"
+      "source_opponent": "[[ASC Diaraf]] {{flagicon|SEN}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3132446"
+      ]
     },
     {
       "saison": "2018/19",
@@ -249,7 +451,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Hassania Agadir]]"
+      "source_opponent": "[[Hassania Agadir]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3127763"
+      ]
     },
     {
       "saison": "2018/19",
@@ -261,7 +466,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Kawkab Marrakesh]]"
+      "source_opponent": "[[Kawkab Marrakesh]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3151001"
+      ]
     },
     {
       "saison": "2018/19",
@@ -273,7 +481,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Kawkab Marrakesh]]"
+      "source_opponent": "[[Kawkab Marrakesh]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3151001"
+      ]
     },
     {
       "saison": "2018/19",
@@ -285,7 +496,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "http://www.cafonline.com/en-us/competitions/championsleague20182019/MatchDetails?MatchId=HERMfYnjufTbfBkXxeL0OC3phCx99h4b9li76koaWabxmU2OzSEaIRryLHJ8KVsB",
-      "source_opponent": "[[Lobi Stars F.C.|Lobi Stars]] {{flagicon|NGA}}"
+      "source_opponent": "[[Lobi Stars F.C.|Lobi Stars]] {{flagicon|NGA}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3144119"
+      ]
     },
     {
       "saison": "2018/19",
@@ -307,7 +521,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Fath Union Sport]]"
+      "source_opponent": "[[Fath Union Sport]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3159224"
+      ]
+    },
+    {
+      "saison": "2018/19",
+      "dateMatch": "2019-04-04",
+      "Journee": "23",
+      "adversaire": "CRA",
+      "Joueur": "M. Nahiri",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3172333"
     },
     {
       "saison": "2018/19",
@@ -319,7 +546,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "source_date": "2019-05-09",
-      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source."
+      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source.",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3178952"
+      ]
     },
     {
       "saison": "2018/19",
@@ -331,7 +561,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wydad_AC_season",
       "report": "",
-      "source_opponent": "[[Kawkab Marrakesh]]"
+      "source_opponent": "[[Kawkab Marrakesh]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3193997"
+      ]
     },
     {
       "saison": "2019/20",
@@ -343,7 +576,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "{{citation needed|date=April 2025}}",
-      "source_opponent": "{{flagicon|MTN}} [[FC Nouadhibou]]"
+      "source_opponent": "{{flagicon|MTN}} [[FC Nouadhibou]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3262017"
+      ]
     },
     {
       "saison": "2019/20",
@@ -355,7 +591,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/difaa-el-jadidi-Iui2yZzh/wydad-athletic-2yuuwjkA/?mid=p0zb0hU5 Soccerway report]",
-      "source_opponent": "[[Difaâ El Jadidi]]"
+      "source_opponent": "[[Difaâ El Jadidi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3256017"
+      ]
+    },
+    {
+      "saison": "2019/20",
+      "dateMatch": "2019-10-27",
+      "Journee": "2",
+      "adversaire": "CAYB",
+      "Joueur": "M. Nahiri",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3256168"
     },
     {
       "saison": "2019/20",
@@ -367,7 +616,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/far-rabat-CMn7Clai/wydad-athletic-2yuuwjkA/?mid=r3KITZ3j Soccerway report]",
-      "source_opponent": "[[ASFAR (football club)|FAR de Rabat]]"
+      "source_opponent": "[[ASFAR (football club)|FAR de Rabat]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3284746"
+      ]
     },
     {
       "saison": "2019/20",
@@ -379,7 +631,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/petro-atletico-2P2lAvWP/wydad-athletic-2yuuwjkA/?mid=4nYso1GJ Report (Soccerway)]",
-      "source_opponent": "{{flagicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]"
+      "source_opponent": "{{flagicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3269931"
+      ]
     },
     {
       "saison": "2019/20",
@@ -391,7 +646,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/renaissance-zemamra-M50CklHf/wydad-athletic-2yuuwjkA/?mid=GlIOr69f Soccerway report]",
-      "source_opponent": "[[Nahdat Zemamra]]"
+      "source_opponent": "[[Nahdat Zemamra]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3288401"
+      ]
     },
     {
       "saison": "2019/20",
@@ -403,7 +661,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/petro-atletico-2P2lAvWP/wydad-athletic-2yuuwjkA/?mid=rwXopLVP Report (Soccerway)]",
-      "source_opponent": "[[Atlético Petróleos de Luanda|Petro de Luanda]] {{flagicon|ANG}}"
+      "source_opponent": "[[Atlético Petróleos de Luanda|Petro de Luanda]] {{flagicon|ANG}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3269938"
+      ]
     },
     {
       "saison": "2019/20",
@@ -415,7 +676,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/hassania-agadir-04t7zgjb/wydad-athletic-2yuuwjkA/?mid=b5erQfbi Soccerway report]",
-      "source_opponent": "[[Hassania Agadir]]"
+      "source_opponent": "[[Hassania Agadir]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3303203"
+      ]
     },
     {
       "saison": "2019/20",
@@ -427,7 +691,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/rapide-oued-zem-r1jzZAop/wydad-athletic-2yuuwjkA/?mid=bmtsEl5d Soccerway report]",
-      "source_opponent": "[[Rapide Oued Zem]]"
+      "source_opponent": "[[Rapide Oued Zem]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3309040"
+      ]
     },
     {
       "saison": "2019/20",
@@ -439,7 +706,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/ir-tanger-xUZ5xVki/wydad-athletic-2yuuwjkA/?mid=EXc3wkjm Soccerway report]",
-      "source_opponent": "[[IR Tanger]]"
+      "source_opponent": "[[IR Tanger]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3328610"
+      ]
     },
     {
       "saison": "2019/20",
@@ -451,7 +721,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/raja-beni-mellal-4KZZYcat/wydad-athletic-2yuuwjkA/?mid=fg0OeAHn Soccerway report]",
-      "source_opponent": "[[Raja Beni Mellal]]"
+      "source_opponent": "[[Raja Beni Mellal]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3410589"
+      ]
     },
     {
       "saison": "2019/20",
@@ -463,7 +736,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/renaissance-zemamra-M50CklHf/wydad-athletic-2yuuwjkA/?mid=pK6NiJMS Soccerway report]",
-      "source_opponent": "[[Nahdat Zemamra]]"
+      "source_opponent": "[[Nahdat Zemamra]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3410632"
+      ]
     },
     {
       "saison": "2019/20",
@@ -475,7 +751,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/moghreb-tetouan-OWfdXU4T/wydad-athletic-2yuuwjkA/?mid=jLByazUe Soccerway report]",
-      "source_opponent": "[[Moghreb Tétouan]]"
+      "source_opponent": "[[Moghreb Tétouan]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3410678"
+      ]
     },
     {
       "saison": "2019/20",
@@ -487,7 +766,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=pvV5Xf0d Soccerway report]",
-      "source_opponent": "[[Olympic Safi]]"
+      "source_opponent": "[[Olympic Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3459547"
+      ]
     },
     {
       "saison": "2019/20",
@@ -499,7 +781,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Wydad_AC_season",
       "report": "[https://www.soccerway.com/match/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=pvV5Xf0d Soccerway report]",
-      "source_opponent": "[[Olympic Safi]]"
+      "source_opponent": "[[Olympic Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3459547"
+      ]
     },
     {
       "saison": "2019/20",
@@ -512,7 +797,10 @@
       "source": "https://lematin.ma/journal/2020/wydad-nourrir-regrets-nul-face-hassania-dagadir/345486.html",
       "note": "Premier pénalty raté avant la pause ; second pénalty marqué à la 74e minute.",
       "report": "[https://www.soccerway.com/match/hassania-agadir-04t7zgjb/wydad-athletic-2yuuwjkA/?mid=WfgmpYq2 Soccerway report]",
-      "source_opponent": "[[Hassania Agadir]]"
+      "source_opponent": "[[Hassania Agadir]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3459567"
+      ]
     },
     {
       "saison": "2019/20",
@@ -522,7 +810,10 @@
       "Joueur": "B. Aouk",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://lematin.ma/express/2020/wydad-incline-face-al-ahly-demi-finale-aller/346203.html"
+      "source": "https://lematin.ma/express/2020/wydad-incline-face-al-ahly-demi-finale-aller/346203.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3332546"
+      ]
     },
     {
       "saison": "2020/21",
@@ -534,7 +825,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.sofascore.com/olympic-safi-wydad-athletic-club/tAosMax",
-      "source_opponent": "[[Olympic Club de Safi|OC Safi]]"
+      "source_opponent": "[[Olympic Club de Safi|OC Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3490829"
+      ]
     },
     {
       "saison": "2020/21",
@@ -546,7 +840,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.sofascore.com/hassania-agadir-wydad-athletic-club/tAosOax",
-      "source_opponent": "[[Hassania Agadir]]"
+      "source_opponent": "[[Hassania Agadir]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3490836"
+      ]
     },
     {
       "saison": "2020/21",
@@ -558,7 +855,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.sofascore.com/fus-rabat-wydad-athletic-club/tAosCax",
-      "source_opponent": "[[Fath Union Sport|FUS Rabat]]"
+      "source_opponent": "[[Fath Union Sport|FUS Rabat]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3518501"
+      ]
     },
     {
       "saison": "2020/21",
@@ -570,7 +870,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/petro-atletico-2P2lAvWP/wydad-athletic-2yuuwjkA/?mid=YiN0rOGH",
-      "source_opponent": "[[Atlético Petróleos de Luanda|Petro de Luanda]] {{flagicon|ANG}}"
+      "source_opponent": "[[Atlético Petróleos de Luanda|Petro de Luanda]] {{flagicon|ANG}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3503815"
+      ]
     },
     {
       "saison": "2020/21",
@@ -582,7 +885,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/kaizer-chiefs-fFZ2CGx0/wydad-athletic-2yuuwjkA/?mid=xQTippn5",
-      "source_opponent": "{{flagicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]]"
+      "source_opponent": "{{flagicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3503805"
+      ]
     },
     {
       "saison": "2020/21",
@@ -594,7 +900,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/berkane-Me4oCiMn/wydad-athletic-2yuuwjkA/?mid=AqTCPSGA",
-      "source_opponent": "[[RS Berkane]]"
+      "source_opponent": "[[RS Berkane]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3560306"
+      ]
     },
     {
       "saison": "2020/21",
@@ -606,7 +915,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/berkane-Me4oCiMn/wydad-athletic-2yuuwjkA/?mid=AqTCPSGA",
-      "source_opponent": "[[RS Berkane]]"
+      "source_opponent": "[[RS Berkane]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3560306"
+      ]
     },
     {
       "saison": "2020/21",
@@ -618,7 +930,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/mc-alger-tnY2Lfcp/wydad-athletic-2yuuwjkA/?mid=UgZZK2M5",
-      "source_opponent": "[[MC Alger]] {{flagicon|ALG}}"
+      "source_opponent": "[[MC Alger]] {{flagicon|ALG}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3559573"
+      ]
     },
     {
       "saison": "2020/21",
@@ -630,7 +945,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/hassania-agadir-04t7zgjb/wydad-athletic-2yuuwjkA/?mid=AR9KbJ1G",
-      "source_opponent": "[[Hassania Agadir]]"
+      "source_opponent": "[[Hassania Agadir]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3574955"
+      ]
     },
     {
       "saison": "2020/21",
@@ -642,7 +960,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/moghreb-tetouan-OWfdXU4T/wydad-athletic-2yuuwjkA/?mid=lQIRaUzP",
-      "source_opponent": "[[Moghreb Tétouan]]"
+      "source_opponent": "[[Moghreb Tétouan]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3582055"
+      ]
     },
     {
       "saison": "2020/21",
@@ -654,7 +975,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/raja-casablanca-vTnNkCKc/wydad-athletic-2yuuwjkA/?mid=d418C7KU",
-      "source_opponent": "[[Raja CA]]"
+      "source_opponent": "[[Raja CA]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3582063"
+      ]
     },
     {
       "saison": "2020/21",
@@ -666,7 +990,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/chabab-mohammedia-vkhbxFLo/wydad-athletic-2yuuwjkA/?mid=Wt23U4vq",
-      "source_opponent": "[[SCC Mohammédia]]"
+      "source_opponent": "[[SCC Mohammédia]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3620583"
+      ]
     },
     {
       "saison": "2021/22",
@@ -678,7 +1005,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/wydad-athletic-2yuuwjkA/youssoufia-berrechid-tItrKfYJ/?mid=fkYNo4gH",
-      "source_opponent": "[[Youssoufia Berrechid]]"
+      "source_opponent": "[[Youssoufia Berrechid]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3662766"
+      ]
     },
     {
       "saison": "2021/22",
@@ -690,7 +1020,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/hearts-of-oak-MceEOzkT/wydad-athletic-2yuuwjkA/?mid=UTTHXr4K",
-      "source_opponent": "{{fbaicon|GHA}} [[Accra Hearts of Oak S.C.|Hearts of Oak]]"
+      "source_opponent": "{{fbaicon|GHA}} [[Accra Hearts of Oak S.C.|Hearts of Oak]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3665784"
+      ]
+    },
+    {
+      "saison": "2021/22",
+      "dateMatch": "2021-12-28",
+      "Journee": "15",
+      "adversaire": "FUS",
+      "Joueur": "G. Mbenza",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3719384"
     },
     {
       "saison": "2021/22",
@@ -702,7 +1045,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/sagrada-IBc0OrpH/wydad-athletic-2yuuwjkA/?mid=GKYy6U7p",
-      "source_opponent": "{{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]"
+      "source_opponent": "{{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3721485"
+      ]
     },
     {
       "saison": "2021/22",
@@ -714,7 +1060,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/wydad-athletic-2yuuwjkA/zamalek-Qk0VR4IS/?mid=OtMrP9EM",
-      "source_opponent": "[[Zamalek SC|Zamalek]] {{fbaicon|EGY}}"
+      "source_opponent": "[[Zamalek SC|Zamalek]] {{fbaicon|EGY}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3721510"
+      ]
     },
     {
       "saison": "2021/22",
@@ -724,7 +1073,10 @@
       "Joueur": "A. El Hassouni",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.lesiteinfo.com/sport/534025-botola-lolympic-de-safi-perd-a-domicile-contre-le-wydad.html"
+      "source": "https://www.lesiteinfo.com/sport/534025-botola-lolympic-de-safi-perd-a-domicile-contre-le-wydad.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3793827"
+      ]
     },
     {
       "saison": "2021/22",
@@ -734,7 +1086,10 @@
       "Joueur": "Y. Jabrane",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.foot-direct.com/live/788248795084934287-wydad-casablanca-vs-far-rabat"
+      "source": "https://www.foot-direct.com/live/788248795084934287-wydad-casablanca-vs-far-rabat",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3793835"
+      ]
     },
     {
       "saison": "2021/22",
@@ -746,7 +1101,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/jeunesse-sportive-soualem-n7cFBVja/wydad-athletic-2yuuwjkA/?mid=4CZzFQ2B",
-      "source_opponent": "[[Jeunesse Sportive Soualem]]"
+      "source_opponent": "[[Jeunesse Sportive Soualem]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3834471"
+      ]
     },
     {
       "saison": "2022/23",
@@ -758,7 +1116,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/rivers-united-b1JSz0K3/wydad-athletic-2yuuwjkA/?mid=YisMMx9f",
-      "source_opponent": "{{fbicon|NGA}} [[Rivers United F.C.|Rivers United]]"
+      "source_opponent": "{{fbicon|NGA}} [[Rivers United F.C.|Rivers United]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3941073"
+      ]
     },
     {
       "saison": "2022/23",
@@ -770,7 +1131,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/raja-casablanca-vTnNkCKc/wydad-athletic-2yuuwjkA/?mid=0IwxO7U6",
-      "source_opponent": "[[Raja CA]]"
+      "source_opponent": "[[Raja CA]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3935070"
+      ]
     },
     {
       "saison": "2022/23",
@@ -782,7 +1146,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/union-touarga-GKY9yk5c/wydad-athletic-2yuuwjkA/?mid=zwgBSPRq",
-      "source_opponent": "[[Union de Touarga]]"
+      "source_opponent": "[[Union de Touarga]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3951724"
+      ]
     },
     {
       "saison": "2022/23",
@@ -794,7 +1161,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/chabab-mohammedia-vkhbxFLo/wydad-athletic-2yuuwjkA/?mid=OziSepFF",
-      "source_opponent": "[[SCC Mohammédia]]"
+      "source_opponent": "[[SCC Mohammédia]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3989599"
+      ]
     },
     {
       "saison": "2022/23",
@@ -806,7 +1176,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.cafonline.com/total-caf-champions-league/2022/matches/2341382/",
-      "source_opponent": "{{fbicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]"
+      "source_opponent": "{{fbicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3975920"
+      ]
     },
     {
       "saison": "2022/23",
@@ -816,7 +1189,10 @@
       "Joueur": "A. El Hassouni",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-21e-journee-match-nul-entre-le-raja-et-le-wydad-de-casablanca-2-2/"
+      "source": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-21e-journee-match-nul-entre-le-raja-et-le-wydad-de-casablanca-2-2/",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4051215"
+      ]
     },
     {
       "saison": "2022/23",
@@ -828,7 +1204,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=lrvk8jB0",
-      "source_opponent": "[[Olympic Club de Safi]]"
+      "source_opponent": "[[Olympic Club de Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4087057"
+      ]
     },
     {
       "saison": "2022/23",
@@ -838,7 +1217,10 @@
       "Joueur": "Y. Jabrane",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.eurosport.fr/football/botola/2022-2023/live-maghreb-de-fes-wydad-athletic-club_mtc1394300/live.shtml"
+      "source": "https://www.eurosport.fr/football/botola/2022-2023/live-maghreb-de-fes-wydad-athletic-club_mtc1394300/live.shtml",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4089133"
+      ]
     },
     {
       "saison": "2023",
@@ -850,7 +1232,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/enyimba-international-tW5m7Mbt/wydad-athletic-2yuuwjkA/?mid=84jko4go",
-      "source_opponent": "[[Enyimba F.C.|Enyimba]] {{fbaicon|NGA}}"
+      "source_opponent": "[[Enyimba F.C.|Enyimba]] {{fbaicon|NGA}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4223255"
+      ]
     },
     {
       "saison": "2023/24",
@@ -862,7 +1247,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/far-rabat-CMn7Clai/wydad-athletic-2yuuwjkA/?mid=lMW0H6E6",
-      "source_opponent": "[[AS FAR (football club)|AS FAR]]"
+      "source_opponent": "[[AS FAR (football club)|AS FAR]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4231028"
+      ]
     },
     {
       "saison": "2023/24",
@@ -872,7 +1260,23 @@
       "Joueur": "Y. Jabrane",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://lematin.ma/sports/ligue-des-champions-zakaria-draoui-maintient-le-wydad-en-vie/203990"
+      "source": "https://lematin.ma/sports/ligue-des-champions-zakaria-draoui-maintient-le-wydad-en-vie/203990",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4197764"
+      ]
+    },
+    {
+      "saison": "2023/24",
+      "dateMatch": "2023-12-29",
+      "Journee": "13",
+      "adversaire": "OCS",
+      "Joueur": "C. Bahri",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://snrtnews.com/ar/article/botola-pro-le-wydad-chute-face-a-locs-89493",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4249139"
+      ]
     },
     {
       "saison": "2023/24",
@@ -882,7 +1286,10 @@
       "Joueur": "Y. Jabrane",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://www.ysscores.com/fr/match/4392722/Moghreb-Atl%C3%A9tico-T%C3%A9touan-vs-Wydad-Casablanca-statics"
+      "source": "https://www.ysscores.com/fr/match/4392722/Moghreb-Atl%C3%A9tico-T%C3%A9touan-vs-Wydad-Casablanca-statics",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4251451"
+      ]
     },
     {
       "saison": "2023/24",
@@ -894,7 +1301,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/fus-rabat-zP99MHKe/wydad-athletic-2yuuwjkA/?mid=lhi27OyR",
-      "source_opponent": "[[Fath Union Sport]]"
+      "source_opponent": "[[Fath Union Sport]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4282904"
+      ]
     },
     {
       "saison": "2023/24",
@@ -906,7 +1316,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/chabab-mohammedia-vkhbxFLo/wydad-athletic-2yuuwjkA/?mid=YcllbKbD",
-      "source_opponent": "[[SCC Mohammédia]]"
+      "source_opponent": "[[SCC Mohammédia]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4282917"
+      ]
     },
     {
       "saison": "2024/25",
@@ -918,7 +1331,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/moghreb-tetouan-OWfdXU4T/wydad-athletic-2yuuwjkA/?mid=hhpX5vB9",
-      "source_opponent": "[[MA Tétouan]]"
+      "source_opponent": "[[MA Tétouan]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4452089"
+      ]
     },
     {
       "saison": "2024/25",
@@ -930,7 +1346,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/chabab-mohammedia-vkhbxFLo/wydad-athletic-2yuuwjkA/?mid=jZfiAvSh",
-      "source_opponent": "[[SCC Mohammédia]]"
+      "source_opponent": "[[SCC Mohammédia]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4475339"
+      ]
     },
     {
       "saison": "2024/25",
@@ -942,7 +1361,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/cod-meknes-E1gvHxFa/wydad-athletic-2yuuwjkA/?mid=vNNN0Rfd",
-      "source_opponent": "[[COD Meknès]]"
+      "source_opponent": "[[COD Meknès]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4475346"
+      ]
     },
     {
       "saison": "2024/25",
@@ -954,7 +1376,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/moghreb-tetouan-OWfdXU4T/wydad-athletic-2yuuwjkA/?mid=UPP2d3l1",
-      "source_opponent": "[[Moghreb Tétouan]]"
+      "source_opponent": "[[Moghreb Tétouan]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4516132"
+      ]
     },
     {
       "saison": "2024/25",
@@ -966,7 +1391,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/union-touarga-GKY9yk5c/wydad-athletic-2yuuwjkA/?mid=vovrtzBU",
-      "source_opponent": "[[Union de Touarga]]"
+      "source_opponent": "[[Union de Touarga]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4529635"
+      ]
     },
     {
       "saison": "2024/25",
@@ -978,7 +1406,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/difaa-el-jadidi-Iui2yZzh/wydad-athletic-2yuuwjkA/?mid=hl2uSrfE",
-      "source_opponent": "[[Difaâ Hassani El Jadidi]]"
+      "source_opponent": "[[Difaâ Hassani El Jadidi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4535671"
+      ]
     },
     {
       "saison": "2024/25",
@@ -990,7 +1421,10 @@
       "Penalty_Rate": 1,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "source_date": "2025-02-16",
-      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source."
+      "note": "Même rencontre ; date locale conservée, décalage d’un jour avec la source.",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4560314"
+      ]
     },
     {
       "saison": "2024/25",
@@ -1000,7 +1434,10 @@
       "Joueur": "M. Raihi",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.eurosport.fr/football/botola/2024-2025/live-wydad-athletic-club-raja-club-athletic_mtc1555100/live.shtml"
+      "source": "https://www.eurosport.fr/football/botola/2024-2025/live-wydad-athletic-club-raja-club-athletic_mtc1555100/live.shtml",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4590862"
+      ]
     },
     {
       "saison": "2024/25",
@@ -1012,7 +1449,20 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wydad_AC_season",
       "report": "https://int.soccerway.com/matches/2025/05/11/morocco/gnf-1/wydad-athletic-club/cr-khemis-zemamra/4651510/",
-      "source_opponent": "[[RCA Zemamra]]"
+      "source_opponent": "[[RCA Zemamra]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4608519"
+      ]
+    },
+    {
+      "saison": "2025/26",
+      "dateMatch": "2025-10-24",
+      "Journee": "2e tour",
+      "adversaire": "Ashanti Kotoko - Ghana",
+      "Joueur": "T. Lorch",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4744159"
     },
     {
       "saison": "2025/26",
@@ -1024,7 +1474,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=6aIMvVyH",
-      "source_opponent": "[[Olympic Club Safi|OC Safi]]"
+      "source_opponent": "[[Olympic Club Safi|OC Safi]]",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4760785"
+      ]
     },
     {
       "saison": "2025/26",
@@ -1036,7 +1489,10 @@
       "Penalty_Rate": 0,
       "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wydad_AC_season",
       "report": "https://www.soccerway.com/match/as-maniema-2BaHDFR2/wydad-athletic-2yuuwjkA/?mid=WMRq1Pu1",
-      "source_opponent": "[[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}"
+      "source_opponent": "[[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4775907"
+      ]
     },
     {
       "saison": "2025/26",
@@ -1046,7 +1502,10 @@
       "Joueur": "H. Ziyech",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.afrik-foot.com/le-premier-but-dhakim-ziyech-qui-arrache-une-victoire-ramadanesque-pour-le-wydad"
+      "source": "https://www.afrik-foot.com/le-premier-but-dhakim-ziyech-qui-arrache-une-victoire-ramadanesque-pour-le-wydad",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4825488"
+      ]
     },
     {
       "saison": "2025/26",
@@ -1056,7 +1515,20 @@
       "Joueur": "H. Ziyech",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.afrik-foot.com/maroc-ziyech-met-fin-a-la-serie-noire-du-wydad"
+      "source": "https://www.afrik-foot.com/maroc-ziyech-met-fin-a-la-serie-noire-du-wydad",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4873482"
+      ]
+    },
+    {
+      "saison": "2025/26",
+      "dateMatch": "2026-05-17",
+      "Journee": "Seixième de finale",
+      "adversaire": "RBM",
+      "Joueur": "N. Amrabet",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4877703"
     },
     {
       "saison": "2025/26",
@@ -1066,7 +1538,10 @@
       "Joueur": "H. Ziyech",
       "Penalty_Marque": 2,
       "Penalty_Rate": 0,
-      "source": "https://sport.le360.ma/football/botola/botola-pro-inwi-hakim-ziyech-porte-le-wydad-avec-un-triple-contre-le-husa_MMCAQEC3DJCCZLKOKOKSQ2CJ6I/"
+      "source": "https://sport.le360.ma/football/botola/botola-pro-inwi-hakim-ziyech-porte-le-wydad-avec-un-triple-contre-le-husa_MMCAQEC3DJCCZLKOKOKSQ2CJ6I/",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4888844"
+      ]
     },
     {
       "saison": "2025/26",
@@ -1076,7 +1551,30 @@
       "Joueur": "H. Ziyech",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://dimascore.ma/fr/match/far-rabat-wydad-ac-1550844"
+      "source": "https://dimascore.ma/fr/match/far-rabat-wydad-ac-1550844",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4894538"
+      ]
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-09-26",
+      "Journee": "1",
+      "adversaire": "WST - Wydad Temara",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5047389"
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-10-18",
+      "Journee": "4",
+      "adversaire": "USAT - Amal Tiznit",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5076333"
     },
     {
       "saison": "2026/27",
@@ -1086,7 +1584,20 @@
       "Joueur": "A. El Hassouni",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.medi1news.com/fr/article/413146.html"
+      "source": "https://www.medi1news.com/fr/article/413146.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5087471"
+      ]
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-10-31",
+      "Journee": "6",
+      "adversaire": "MAT",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5101414"
     },
     {
       "saison": "2026/27",
@@ -1096,7 +1607,10 @@
       "Joueur": "A. El Hassouni",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.fotmob.com/fr/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k"
+      "source": "https://www.fotmob.com/fr/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5155421"
+      ]
     },
     {
       "saison": "2026/27",
@@ -1106,7 +1620,10 @@
       "Joueur": "Y. Jabrane",
       "Penalty_Marque": 0,
       "Penalty_Rate": 1,
-      "source": "https://www.fotmob.com/fr/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k"
+      "source": "https://www.fotmob.com/fr/matches/raja-casablanca-vs-wydad-casablanca/9kgp05k",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5155421"
+      ]
     },
     {
       "saison": "2026/27",
@@ -1116,7 +1633,10 @@
       "Joueur": "S. Ganvoula",
       "Penalty_Marque": 1,
       "Penalty_Rate": 0,
-      "source": "https://www.elbotola.com/fr/article/2026-12-27-20-23-524.html"
+      "source": "https://www.elbotola.com/fr/article/2026-12-27-20-23-524.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5157121"
+      ]
     }
   ]
 }

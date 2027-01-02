@@ -800,10 +800,17 @@ def penalty_sources():
         event['match_key'] = '_'.join(str(event[field]).strip().replace('/', '-') for field in ['saison', 'dateMatch', 'Journee', 'adversaire'])
         event['equipe'] = canonical_club_name(event['adversaire'])
         events.append(event)
+    event_matches = {tuple(e[field] for field in ['saison', 'dateMatch', 'Journee', 'adversaire']) for e in events}
+    for row in audit:
+        row['match_key'] = '_'.join(str(row[field]).strip().replace('/', '-') for field in ['saison', 'dateMatch', 'Journee', 'adversaire'])
+        row['equipe'] = canonical_club_name(row['adversaire'])
     return render_template(
         'penalties.html', events=sorted(events, key=lambda e: e['dateMatch'], reverse=True),
         updated=evidence['updated'], match_count=len(audit),
-        documented_count=sum(row['statut'] == 'evenements_documentes_non_exhaustif' for row in audit),
+        documented_count=len(event_matches),
+        audit=sorted(audit, key=lambda row: row['dateMatch'], reverse=True),
+        reviewed_count=sum(bool(row.get('reviewed')) for row in audit),
+        limited_count=sum(row['statut'] == 'sources_incompletes' for row in audit),
         scored=sum(event['Penalty_Marque'] for event in events),
         missed=sum(event['Penalty_Rate'] for event in events)
     )

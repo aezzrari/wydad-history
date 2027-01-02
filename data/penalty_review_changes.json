@@ -1,0 +1,356 @@
+{
+  "date": "2027-01-02",
+  "penalty_changes": [
+    {
+      "saison": "2011",
+      "dateMatch": "2011-08-15",
+      "Journee": "Phase de poules",
+      "adversaire": "EST",
+      "Joueur": "Y. Kaddioui",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/1107519",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2011",
+      "dateMatch": "2011-09-16",
+      "Journee": "Phase de poules",
+      "adversaire": "MCA",
+      "Joueur": "A. Ajeddou",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/1107522",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2013/14",
+      "dateMatch": "2013-11-29",
+      "Journee": "11",
+      "adversaire": "RSB",
+      "Joueur": "M. Ivona",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://lematin.ma/supplement/sport/2013/championnat-pro-elite-1-11e-journee_le-mat-marque-le-pas-le-wac-revient/championnat-pro-elite-111e-journee-wydad-rsb-3-2_le-wac-pointe-son-nez/192265/amp",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2385251"
+      ],
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2014/15",
+      "dateMatch": "2015-02-01",
+      "Journee": "17",
+      "adversaire": "MAS",
+      "Joueur": "B. Koné",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2529873",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-08-14",
+      "Journee": "Phase de poules",
+      "adversaire": "ASEC Mimosa - CI",
+      "Joueur": "R. El Hajhouj",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2694561",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-09-24",
+      "Journee": "Demi-finale",
+      "adversaire": "Zamalek",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://lematin.ma/journal/2016/le-wydad-rate-la-finale-mais-sauve-l-honneur/254898.html",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2753494"
+      ],
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2016-10-28",
+      "Journee": "7",
+      "adversaire": "DHJ",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2876460",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2016-12-11",
+      "Journee": "12",
+      "adversaire": "HUSA",
+      "Joueur": "W. Jibor",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2878358",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016/17",
+      "dateMatch": "2017-06-13",
+      "Journee": "30",
+      "adversaire": "FUS",
+      "Joueur": "F. Ondama",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2912025",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2017/18",
+      "dateMatch": "2017-12-21",
+      "Journee": "6",
+      "adversaire": "CRA",
+      "Joueur": "A. Khadrouf",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/2950558",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2017/18",
+      "dateMatch": "2018-04-21",
+      "Journee": "26",
+      "adversaire": "KACM",
+      "Joueur": "A. Atouchi",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3034353",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2018/19",
+      "dateMatch": "2019-04-04",
+      "Journee": "23",
+      "adversaire": "CRA",
+      "Joueur": "M. Nahiri",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3172333",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2019/20",
+      "dateMatch": "2019-10-27",
+      "Journee": "2",
+      "adversaire": "CAYB",
+      "Joueur": "M. Nahiri",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3256168",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2021/22",
+      "dateMatch": "2021-12-28",
+      "Journee": "15",
+      "adversaire": "FUS",
+      "Joueur": "G. Mbenza",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/3719384",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2023/24",
+      "dateMatch": "2023-12-29",
+      "Journee": "13",
+      "adversaire": "OCS",
+      "Joueur": "C. Bahri",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://snrtnews.com/ar/article/botola-pro-le-wydad-chute-face-a-locs-89493",
+      "additional_sources": [
+        "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4249139"
+      ],
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2025/26",
+      "dateMatch": "2025-10-24",
+      "Journee": "2e tour",
+      "adversaire": "Ashanti Kotoko - Ghana",
+      "Joueur": "T. Lorch",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4744159",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2025/26",
+      "dateMatch": "2026-05-17",
+      "Journee": "Seixième de finale",
+      "adversaire": "RBM",
+      "Joueur": "N. Amrabet",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/4877703",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-09-26",
+      "Journee": "1",
+      "adversaire": "WST - Wydad Temara",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5047389",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-10-18",
+      "Journee": "4",
+      "adversaire": "USAT - Amal Tiznit",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5076333",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2026/27",
+      "dateMatch": "2026-10-31",
+      "Journee": "6",
+      "adversaire": "MAT",
+      "Joueur": "S. Ganvoula",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.transfermarkt.fr/spielbericht/index/spielbericht/5101414",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-03-06",
+      "Journee": "Premier tour",
+      "adversaire": "AS Douanes Niamey - Niger",
+      "Joueur": "R. El Hajhouj",
+      "Penalty_Marque": 1,
+      "Penalty_Rate": 0,
+      "source": "https://www.matchendirect.fr/live-score/douanes-niamey-wac-casablanca_aaadbt4507ey26v6ggrly31m1.html",
+      "note": "Pénalty marqué en fin de rencontre ; qualification malgré la défaite 2-1.",
+      "previous": [
+        0,
+        0
+      ]
+    },
+    {
+      "saison": "2018/19",
+      "dateMatch": "2018-11-22",
+      "Journee": "2",
+      "adversaire": "CAYB",
+      "Joueur": "W. Jibor",
+      "Penalty_Marque": 0,
+      "Penalty_Rate": 1,
+      "source": "https://m.elbotola.com/article/2018-11-22-16-29-995.html/",
+      "note": "Pénalty repoussé, repris par B. Aouk : le but sur le rebond n’est pas un pénalty marqué.",
+      "previous": [
+        0,
+        0
+      ]
+    }
+  ],
+  "goal_corrections": [
+    {
+      "saison": "2016",
+      "dateMatch": "2016-09-24",
+      "Journee": "Demi-finale",
+      "adversaire": "Zamalek",
+      "Joueur": "I. Haddad",
+      "before": "0.0",
+      "after": "1",
+      "source": "https://lematin.ma/journal/2016/le-wydad-rate-la-finale-mais-sauve-l-honneur/254898.html"
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-09-24",
+      "Journee": "Demi-finale",
+      "adversaire": "Zamalek",
+      "Joueur": "F. Ondama",
+      "before": "0.0",
+      "after": "2",
+      "source": "https://lematin.ma/journal/2016/le-wydad-rate-la-finale-mais-sauve-l-honneur/254898.html"
+    },
+    {
+      "saison": "2016",
+      "dateMatch": "2016-09-24",
+      "Journee": "Demi-finale",
+      "adversaire": "Zamalek",
+      "Joueur": "W. Jibor",
+      "before": "0.0",
+      "after": "2",
+      "source": "https://lematin.ma/journal/2016/le-wydad-rate-la-finale-mais-sauve-l-honneur/254898.html"
+    }
+  ]
+}
